@@ -70,7 +70,7 @@
 
 ## Transfers History
 
-### Top Arrivals
+### Arrivals
 
 | Player/Position | Club | Transfer Fee |
 |---|---|---|
@@ -79,15 +79,13 @@
 | Florinel Coman (LW) |  | free transfer |
 
 
-### Top Departures
+### Departures
 
 | Player/Position | Club | Transfer Fee |
 |---|---|---|
 | Sam Howes (GK) |  | Necessary sales / loan |
 | Noah Phillips (GK) |  | Necessary sales / loan |
 | Dan Happe (CB) |  | Necessary sales / loan |
-
-[All Departures](Link to All Departures)
 
 ### Transfer Balance
 
