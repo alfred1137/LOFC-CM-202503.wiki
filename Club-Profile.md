@@ -35,33 +35,37 @@
 
 ### Squad List
 
-| Player Name          | Position | Age | Market Value | Wage    | Loan Status       |
-|-----------------------|----------|-----|--------------|---------|-------------------|
-| Josh Keeley          | GK       | 21  | £2.5M        | £2K     | Permanent          |
-| Jamie Norman         | GK       | 16 | £275K     | £600     | Permanent        |
-| Jesús Angulo         | CB       | 26  | £5.5M        | £11K    | Permanent         |
-| Omar Beckles         | CB       | 32  | £250K        | £5K         | Permanent        |
-| Brandon Cooper       | CB       | 24  | £575K      | £5K     | Permanent        |
-| Tyler Bindon         | CB       | 19 | £4.4M     | £3K         | Permanent          |
-| Jack Simpson         | CB       | 27 | £675K     | £5K         | Permanent         |
-| Bogdan Mykhailichenko| LB       | 27  | £2.2M        | £7K     | Permanent         |
-| Jack Currie          | LB        | 22  | £1.2M        | £5K     | Loan from OXF        |
-| Sean Clare           | RB       | 28 | £375K      | £5K         | Permanent         |
-| Dominic Ball         | CDM      | 29  | £400K        | £6K     | Permanent         |
-| Erik Lira            | CDM      | 24  | £6.5M        | £9K     | Permanent         |
-| Lewis Warrington     | CDM      | 22  | £1.6M        | £4K         | Permanent          |
-| Dele Alli            | CM/CAM     | 28  | £4.5M        | £20K    | Loan from COM        |
-| Jamie Donley         | CAM      | 19  | £2.4M        | £4K     | Loan from TOT  |
-| Alexis Vega          | LM/LW      | 26  | £10.0M       | £14K     | Permanent         |
-| Florinel Coman       | LW       | 26  | £6.5M        | £12K    | Permanent         |
-| Diallang Jaiyesimi   | LM       | 26  | £325K        | £5K    | Permanent         |
-| Ollie O'Neill        | LM       | 21  | £1.4M       | £4K         | Permanent          |
-| Dilan Markanday      | RM       | 23  | £900K        | £5K     | Loan from BLA      |
-| Harry Myers          | RM/ST/LM   | 16 | £1.9M    | £3K     | Permanent     |
-| Elijah Just          | RW     | 24 | £1.0M     | £8K         | Permanent          |
-| Will Lankshear       | ST       | 19  | £1.6M        | £29K    | Loan from TOT        |
-| Sonny Perkins        | ST/RM     | 20  | £1.5M        | £4K   | Loan from LEE        |
-| Charlie Kelman       | ST       | 22  | £725K        | £5K     | Loan from QPR |
+| Player Name           | Position | Alt Position | Age | Overall Rating | Market Value | Wage    | Transfer Status               | Player Join Date |
+|------------------------|-------|---------|-----|----------------|--------------|---------|-------------------------------|------------------|
+| Jamie Norman          | GK    |         | 16  | 50             | £275K     | £600     | Permanent                    | 12/07/2024       |
+| Josh Keeley           | GK    |         | 21  | 64             | £2.5M        | £2K     | Permanent                      | 01/07/2024       |
+| Brandon Cooper        | CB    |         | 24  | 64             | £575K      | £5K     | Permanent                      | 16/01/2024       |
+| Jack Simpson          | CB    | LB      | 27  | 66             | £675K     | £5K         | Permanent                      | 29/02/2024       |
+| Jesús Angulo          | CB    | LB      | 26  | 75             | £5.5M        | £11K    | Permanent                      | 10/07/2024       |
+| Omar Beckles          | CB    |         | 32  | 65             | £250K        | £5K         | Permanent                    | 01/07/2021       |
+| Tyler Bindon          | CB    | RB      | 19  | 68             | £4.4M     | £3K         | Permanent                     | 25/07/2024       |
+| Jack Currie           | LB    |         | 22  | 65             | £1.2M        | £5K     | Loan from Oxford United       | 05/07/2024       |
+| Bogdan Mykhailichenko | LB    |         | 27  | 72             | £2.2M        | £7K     | Permanent                      | 31/08/2024       |
+| Sean Clare            | RB    | RM/CB   | 28  | 65             | £375K      | £5K         | Permanent                    | 30/06/2024       |
+| Dominic Ball          | CDM   | CM      | 29  | 66             | £400K        | £6K     | Permanent                      | 30/06/2024       |
+| Erik Lira             | CDM   | CM/CB   | 24  | 74             | £6.5M        | £9K     | Permanent                      | 18/07/2024       |
+| Lewis Warrington      | CDM   | CM      | 22  | 66             | £1.6M        | £4K         | Permanent                     | 16/07/2024       |
+| Dele Alli             | CM    | CAM     | 28  | 74             | £4.5M        | £20K    | Loan from Como 1907           | 19/01/2025       |
+| Mihály Kata           | CM    | CDM     | 22  | 71             | £1.5M        | £4K   | Permanent            | 28/08/2024       |
+| Diallang Jaiyesimi    | LM    | RM/RB   | 26  | 61             | £325K        | £5K    | Permanent              | 30/06/2024       |
+| Ollie O'Neill         | LM    | RM      | 21  | 65             | £1.4M       | £4K         | Permanent                     | 23/01/2024       |
+| Aaron Nemane          | RM    | RB      | 27  | 66             | £2.5M        | £2K     | Permanent                      | 12/07/2024       |
+| Dilan Markanday       | RM    | CAM     | 23  | 66             | £900K        | £5K     | Loan from Blackburn Rovers    | 18/01/2022       |
+| Harry Myers           | RM    | ST/LM   | 16  | 61             | £1.9M    | £3K     | Permanent                | 13/08/2024       |
+| Ethan Galbraith       | CAM   | CM/RB   | 23  | 67             | £1.6M        | £4K         | Permanent                     | 01/07/2023       |
+| Jamie Donley          | CAM   | ST      | 19  | 64             | £2.4M        | £4K     | Loan from Tottenham Hotspur  | 11/01/2022       |
+| Florinel Coman        | LW    | LM/RM   | 26  | 75             | £6.5M        | £12K    | Permanent                      | 13/07/2024       |
+| Elijah Just           | RW    | CAM/LW  | 24  | 66             | £1.0M     | £8K         | Permanent                     | 28/08/2024       |
+| Alexis Vega           | ST    | LW/LM   | 26  | 76             | £5.5M        | £11K    | Permanent                      | 12/07/2024       |
+| Charlie Kelman        | ST    | RM      | 22  | 63             | £725K        | £5K     | Loan from Queens Park Rangers | 14/10/2020       |
+| Sonny Perkins         | ST    | RM      | 20  | 62             | £1.5M        | £4K   | Loan from Leeds United       | 19/07/2022       |
+| Will Lankshear        | ST    |         | 19  | 61             | £1.6M        | £29K    | Loan from Tottenham Hotspur  | 01/07/2023       |
+
 
 ## Transfers History
 
