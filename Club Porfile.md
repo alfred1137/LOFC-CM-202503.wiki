@@ -6,7 +6,23 @@
 *   **Founded:** Jan 1, 1881
 *   **Nickname:** The O's
 *   **Address:** Brisbane Road, E10 5NF London, England
-*   **Website:** www.leytonorient.com
+*   **Website:** [www.leytonorient.com](www.leytonorient.com)
+
+### Stadium
+
+*   **Stadium Name:** Brisbane Road
+*   **Capacity:** 9.271 Seats
+
+## Tactics
+
+### **Formation:** 4-2-3-1
+* **ST**: Poacher
+* **L/RM**: Inside forward (Attack)
+* **CAM**: Shadow striker
+* **CDM**: Deeplying playmaker / Holding midfielder pairing
+* **L/RB**: Fullback / Attacking wingback (situational)
+* **CB**: Defender
+* **GK**: Stopper goalkeeper
 
 ## Squad Information
 
@@ -50,10 +66,7 @@
 | S. Perkins        | ST/RM     | 20  | £1.5M        | £4K   | Loan (LEE)        |
 | C. Kelman            | ST       | 22  | £725K        | £5K     | Permanent          |
 
-## Stadium
 
-*   **Stadium Name:** Brisbane Road
-*   **Capacity:** 9.271 Seats
 
 ## Transfers History
 
