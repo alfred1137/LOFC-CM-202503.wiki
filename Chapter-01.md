@@ -7,12 +7,13 @@ Arriving in June 2024, I knew immediate action was needed. The squad required a 
 ## Transfer Activity
 
 Here's a summary of the comings and goings at Brisbane Road during the summer transfer window:
-
-| Transfer Type | Player Name(s)                                                     | Notes                                                                      |
-| :------------ | :--------------------------------------------------------------- | :------------------------------------------------------------------------- |
-| **Ins**       | Jesus Angulo (free), Alexis Vega (free), Florinel Coman (free), Erik Lira (free), Mihaly Kata (free), Eluah Just (free), Bogdan Mykhailichenko (free), Tyler Bindon            | Key signings to add experience and quality; investment in youth with Bindon |
-| **Ins**       | Dele Alli, Will Lanskshear, J. Donley, D. Markanday, J. Currie                                                 | Loan signings to add squad depth                                                        |
-| **Outs**      | Sam Howes, Noah Phillips, Dan Happe, Dan Agyei, Tom James, Jordan Graham, Jayden Sweeney | Necessary sales / loan to generate funds and streamline the squad.                     |
+| Transfer Type | Player Name(s) | Notes |
+| :------------ | :------------ | :------------ |
+| **Ins (Permanent)** | Aaron Nemane (£370K), Tyler Bindon (£2.5M) | Strategic paid transfers to strengthen key positions |
+| **Ins (Free Agents)** | Jesus Angulo, Alexis Vega, Florinel Coman, Erik Lira, Mihály Kata, Elijah Just, Bogdan Mykhailichenko | Exploiting free transfer market for high-quality players |
+| **Ins (Loans)** | Dele Alli (Como), Will Lankshear (Tottenham), Jamie Donley (Tottenham), Dilan Markanday (Blackburn), Jack Currie (Oxford United) | Strategic loan signings to add depth |
+| **Outs (Permanent)** | Sam Howes (£150K), Noah Phillips (£250K), Darren Pratley (£89K), Jordan Brown (£850K), Tom James (£450K), Jordan Graham (£500K), Dan Happe (£700K), Dan Agyei (£550K), Jayden Sweeney (£530K) | Generated £4.07M in sales |
+| **Outs (Loans)** | Azeem Abdulai (Cambridge), Zech Obiero (USL Dunkerque), Charlie Pegrum (Northampton) | Youth development loans |
 
 You will notice that I have extensively exploited the free transfer mechanism to strengthen the squad. Many of those free players represnets their national team but play in a league that is not currently in the game. There are two downsides to this. First, the wage bill of these players are significantly higher than team average, which you will see in the squad table below. Second - and it is a game breaking factor - their player ratings (70+) are so much higher than the rest of the team (around 65). 
 
@@ -20,36 +21,37 @@ To balance out the fairness, I am thinking to let some of this OP players go at 
 
 ## Current Squad
 
-| Player Name          | Position | Age | Market Value | Wage    | Loan Status       |
-|-----------------------|----------|-----|--------------|---------|-------------------|
-| J. Keeley            | GK       | 21  | £2.5M        | £2K     | Permanent          |
-| J. Norman         | GK       | 16 | £275K     | £600     | Permanent        |
-| J. Angulo            | CB       | 26  | £5.5M        | £11K    | Permanent         |
-| O. Beckles         | CB       | 32  | £250K        | £5K         | Permanent        |
-| B. Cooper         | CB       | 24  | £575K      | £5K     | Permanent        |
-| T. Bindon         | CB       | 19 | £4.4M     | £3K         | Permanent          |
-| J. Simpson          | CB       | 27 | £675K     | £5K         | Permanent         |
-| B. Mykhailichenko    | LB       | 27  | £2.2M        | £7K     | Permanent         |
-| J. Currie            | LB       | 22  | £1.2M        | £5K     | Loan (OXF)        |
-| S. Clare         | RB       | 28 | £375K      | £5K         | Permanent         |
-| D. Ball            | CDM      | 29  | £400K        | £6K     | Permanent         |
-| E. Lira             | CDM      | 24  | £6.5M        | £9K     | Permanent         |
-| L. Warrington         | CDM      | 22  | £1.6M        | £4K         | Permanent          |
-| A. Abdulai          | CDM      | 21 | £1.2M     | £4K         | Loan (CAT)         |
-| Z. Obiero            | CM       | 19  | £925K        | £4K     | Loan (USLD)         |
-| D. Alli           | CM/CAM     | 28  | £4.5M        | £20K    | Loan (COM)        |
-| J. Donley            | CAM      | 19  | £2.4M        | £4K     | Loan (TOT)  |
-| A. Vega          | LM/LW      | 26  | £10.0M       | £14K     | Permanent         |
-| F. Coman             | LW       | 26  | £6.5M        | £12K    | Permanent         |
-| D. Jaiyesimi         | LM       | 26  | £325K        | £5K    | Permanent     |
-| O. O'Neill         | LM       | 21  | £1.4M       | £4K         | Permanent          |
-| D. Markanday          | RM       | 23  | £900K        | £5K     | Loan (BLA)      |
-| C. Pegrum            | RM       | 20  | £300K        | £4K     | Loan (NHT)         |
-| H. Myers          | RM/ST/LM   | 16 | £1.9M    | £3K     | Permanent     |
-| E. Just           | RW     | 24 | £1.0M     | £8K         | Permanent          |
-| W. Lankshhear        | ST       | 19  | £1.6M        | £29K    | Loan (TOT)        |
-| S. Perkins        | ST/RM     | 20  | £1.5M        | £4K   | Loan (LEE)        |
-| C. Kelman            | ST       | 22  | £725K        | £5K     | Permanent          |
+| Player Name           | Position | Alt Position | Age | Overall Rating | Market Value | Wage    | Transfer Status               | Player Join Date |
+|------------------------|-------|---------|-----|----------------|--------------|---------|-------------------------------|------------------|
+| Jamie Norman          | GK    |         | 16  | 50             | £275K     | £600     | Permanent                    | 12/07/2024       |
+| Josh Keeley           | GK    |         | 21  | 64             | £2.5M        | £2K     | Permanent                      | 01/07/2024       |
+| Brandon Cooper        | CB    |         | 24  | 64             | £575K      | £5K     | Permanent                      | 16/01/2024       |
+| Jack Simpson          | CB    | LB      | 27  | 66             | £675K     | £5K         | Permanent                      | 29/02/2024       |
+| Jesús Angulo          | CB    | LB      | 26  | 75             | £5.5M        | £11K    | Permanent                      | 10/07/2024       |
+| Omar Beckles          | CB    |         | 32  | 65             | £250K        | £5K         | Permanent                    | 01/07/2021       |
+| Tyler Bindon          | CB    | RB      | 19  | 68             | £4.4M     | £3K         | Permanent                     | 25/07/2024       |
+| Jack Currie           | LB    |         | 22  | 65             | £1.2M        | £5K     | Loan from Oxford United       | 05/07/2024       |
+| Bogdan Mykhailichenko | LB    |         | 27  | 72             | £2.2M        | £7K     | Permanent                      | 31/08/2024       |
+| Sean Clare            | RB    | RM/CB   | 28  | 65             | £375K      | £5K         | Permanent                    | 30/06/2024       |
+| Dominic Ball          | CDM   | CM      | 29  | 66             | £400K        | £6K     | Permanent                      | 30/06/2024       |
+| Erik Lira             | CDM   | CM/CB   | 24  | 74             | £6.5M        | £9K     | Permanent                      | 18/07/2024       |
+| Lewis Warrington      | CDM   | CM      | 22  | 66             | £1.6M        | £4K         | Permanent                     | 16/07/2024       |
+| Dele Alli             | CM    | CAM     | 28  | 74             | £4.5M        | £20K    | Loan from Como 1907           | 19/01/2025       |
+| Mihály Kata           | CM    | CDM     | 22  | 71             | £1.5M        | £4K   | Permanent            | 28/08/2024       |
+| Diallang Jaiyesimi    | LM    | RM/RB   | 26  | 61             | £325K        | £5K    | Permanent              | 30/06/2024       |
+| Ollie O'Neill         | LM    | RM      | 21  | 65             | £1.4M       | £4K         | Permanent                     | 23/01/2024       |
+| Aaron Nemane          | RM    | RB      | 27  | 66             | £2.5M        | £2K     | Permanent                      | 12/07/2024       |
+| Dilan Markanday       | RM    | CAM     | 23  | 66             | £900K        | £5K     | Loan from Blackburn Rovers    | 18/01/2022       |
+| Harry Myers           | RM    | ST/LM   | 16  | 61             | £1.9M    | £3K     | Permanent                | 13/08/2024       |
+| Ethan Galbraith       | CAM   | CM/RB   | 23  | 67             | £1.6M        | £4K         | Permanent                     | 01/07/2023       |
+| Jamie Donley          | CAM   | ST      | 19  | 64             | £2.4M        | £4K     | Loan from Tottenham Hotspur  | 11/01/2022       |
+| Florinel Coman        | LW    | LM/RM   | 26  | 75             | £6.5M        | £12K    | Permanent                      | 13/07/2024       |
+| Elijah Just           | RW    | CAM/LW  | 24  | 66             | £1.0M     | £8K         | Permanent                     | 28/08/2024       |
+| Alexis Vega           | ST    | LW/LM   | 26  | 76             | £5.5M        | £11K    | Permanent                      | 12/07/2024       |
+| Charlie Kelman        | ST    | RM      | 22  | 63             | £725K        | £5K     | Loan from Queens Park Rangers | 14/10/2020       |
+| Sonny Perkins         | ST    | RM      | 20  | 62             | £1.5M        | £4K   | Loan from Leeds United       | 19/07/2022       |
+| Will Lankshear        | ST    |         | 19  | 61             | £1.6M        | £29K    | Loan from Tottenham Hotspur  | 01/07/2023       |
+
 
 ## Tactical Approach: The 4-2-3-1 meta
 
@@ -80,6 +82,8 @@ I'm no accountant, but I understand the importance of keeping the books balanced
 | Wage Increases     | £5,448,575      | Increased spending on player wages due to new signings and contract renewals |
 
 ## Early Season Form: A Promising Start
+
+As of the time of the release of this Chapter 01, we are in mid-October in game. We have played 18 games so far, including 11 League One games, and 7 Cup ties or friendlies.
 
 The results have been encouraging so far! After 18 games, we boast a record of 14 wins, 2 draws, and just 2 losses. We are banging in the goals, with 26 scored, and a mean defense with only 3 conceded, the biggest win so far has been a 4-0 drubbing of Rotherham in August, but we suffered a 1-0 set back at Bolton in September.
 

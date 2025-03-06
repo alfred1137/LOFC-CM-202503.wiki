@@ -1,7 +1,7 @@
 ![Image 24: Leyton Orient](https://tmssl.akamaized.net//images/wappen/head/1150.png?lm=1485645647)
 # Leyton Orient
 ## Profile
-*   **League:** League Two
+*   **League:** League One
 *   **League Level:** Third Tier
 *   **Founded:** Jan 1, 1881
 *   **Nickname:** The O's
@@ -11,7 +11,7 @@
 ### Stadium
 
 *   **Stadium Name:** Brisbane Road
-*   **Capacity:** 9.271 Seats
+*   **Capacity:** 9,271 Seats
 
 ## Tactics
 
@@ -26,12 +26,13 @@
 
 ## Squad Information
 
-*   **Total Market Value:**
+*   **Total Market Value:** £57.8M
 *   **Squad Size:** 28
-*   **Average Age:**
-*   **Foreigners:** Number / Percentage
-*   **National Team Players:**
-*   **Current Transfer Record:**
+*   **Average Age:** 23.54
+*   **Foreigners:** 8 (28.6%)
+*   **National Team Players:** 5
+*   **Average Overall Rating:** 66.5
+*   **Current Transfer Record:** £2.5M (Tyler Bindon from Reading)
 
 ### Squad List
 
@@ -42,7 +43,7 @@
 | Brandon Cooper        | CB    |         | 24  | 64             | £575K      | £5K     | Permanent                      | 16/01/2024       |
 | Jack Simpson          | CB    | LB      | 27  | 66             | £675K     | £5K         | Permanent                      | 29/02/2024       |
 | Jesús Angulo          | CB    | LB      | 26  | 75             | £5.5M        | £11K    | Permanent                      | 10/07/2024       |
-| Omar Beckles          | CB    |         | 32  | 65             | £250K        | £5K         | Permanent                    | 01/07/2021       |
+| Omar Beckles [C]      | CB    |         | 32  | 65             | £250K        | £5K         | Permanent                    | 01/07/2021       |
 | Tyler Bindon          | CB    | RB      | 19  | 68             | £4.4M     | £3K         | Permanent                     | 25/07/2024       |
 | Jack Currie           | LB    |         | 22  | 65             | £1.2M        | £5K     | Loan from Oxford United       | 05/07/2024       |
 | Bogdan Mykhailichenko | LB    |         | 27  | 72             | £2.2M        | £7K     | Permanent                      | 31/08/2024       |
@@ -50,8 +51,8 @@
 | Dominic Ball          | CDM   | CM      | 29  | 66             | £400K        | £6K     | Permanent                      | 30/06/2024       |
 | Erik Lira             | CDM   | CM/CB   | 24  | 74             | £6.5M        | £9K     | Permanent                      | 18/07/2024       |
 | Lewis Warrington      | CDM   | CM      | 22  | 66             | £1.6M        | £4K         | Permanent                     | 16/07/2024       |
-| Dele Alli             | CM    | CAM     | 28  | 74             | £4.5M        | £20K    | Loan from Como 1907           | 19/01/2025       |
-| Mihály Kata           | CM    | CDM     | 22  | 71             | £1.5M        | £4K   | Permanent            | 28/08/2024       |
+| Dele Alli [C]            | CM    | CAM     | 28  | 74             | £4.5M        | £20K    | Loan from Como 1907           | 19/01/2025       |
+| Mihály Kata [C]         | CM    | CDM     | 22  | 71             | £1.5M        | £4K   | Permanent            | 28/08/2024       |
 | Diallang Jaiyesimi    | LM    | RM/RB   | 26  | 61             | £325K        | £5K    | Permanent              | 30/06/2024       |
 | Ollie O'Neill         | LM    | RM      | 21  | 65             | £1.4M       | £4K         | Permanent                     | 23/01/2024       |
 | Aaron Nemane          | RM    | RB      | 27  | 66             | £2.5M        | £2K     | Permanent                      | 12/07/2024       |
