@@ -71,20 +71,36 @@
 
 ### Arrivals
 
-| Player/Position | Club | Transfer Fee |
-|---|---|---|
-| Jesus Angulo (CB) |  | free transfer |
-| Alexis Vega (LM/LW) |  | free transfer |
-| Florinel Coman (LW) |  | free transfer |
-
+| Player                      | From Club              | Transfer Fee | Date   |
+| --------------------------- | ---------------------- | ------------- | ------ |
+| Aaron Nemane                | Milton Keynes Dons       | £370K         | 12 Jul |
+| Tyler Bindon                | Reading                | £2.5M         | 25 Jul |
+| Jesus Angulo                | Free Agent             | Free          | 10 Jul |
+| Alexis Vega                 | Free Agent             | Free          | 12 Jul |
+| Florinel Coman              | Free Agent             | Free          | 13 Jul |
+| Erik Lira                   | Free Agent             | Free          | 18 Jul |
+| Mihály Kata                 | Free Agent             | Free          | 28 Aug |
+| Eluah Just                  | Free Agent             | Free          | 28 Aug |
+| Bogdan Mykhailichenko       | Free Agent             | Free          | 31 Aug |
+| Dele Alli                   | Como                   | Loan          | 17 Jul |
+| Will Lankshear              | Tottenham Hotspur      | Loan          | 07 Aug |
 
 ### Departures
 
-| Player/Position | Club | Transfer Fee |
-|---|---|---|
-| Sam Howes (GK) |  | Necessary sales / loan |
-| Noah Phillips (GK) |  | Necessary sales / loan |
-| Dan Happe (CB) |  | Necessary sales / loan |
+| Player                      | To Club                | Transfer Fee | Date   |
+| --------------------------- | ---------------------- | ------------- | ------ |
+| Sam Howes                   | Northampton Town       | £150K         | 08 Jul |
+| Noah Phillips               | Harrogate Town         | £250K         | 11 Jul |
+| Darren Pratley              | FC Eindhoven           | £89K          | 11 Jul |
+| Jordan Brown                | Bradford               | £850K         | 18 Jul |
+| Tom James                   | FC Lugano              | £450K         | 25 Jul |
+| Jordan Graham               | Paris FC               | £500K         | 27 Jul |
+| Dan Happe                   | USL Dunkerque          | £700K         | 11 Aug |
+| Dan Agyei                   | FC Sion                | £550K         | 22 Aug |
+| Jayden Sweeney              | FC Augsburg            | £530K         | 31 Aug |
+| Azeem Abdulai               | Cambridge United       | Loan          | 16 Jul |
+| Zech Obiero                 | USL Dunkerque          | Loan          | 18 Jul |
+| Charlie Pegrum              | Northampton Town       | Loan          | 19 Jul |
 
 ### Transfer Balance
 
@@ -92,7 +108,6 @@
 |---|---|
 | Player Sale | £4,069,000 | 
 | Player Purchase | £3,675,524  | 
-| Overall Balance |  | 
 
 ## Performance
 
