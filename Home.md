@@ -1,3 +1,6 @@
+# Leyton Orient EA FC25 Career Mode
+
+## Introduction
 Hello football fans! I'm excited to kick off my journey as Filippo Inzaghi, the new Italian manager of **Leyton Orient** in EA FC 2025 Career Mode. 
 
 In this alternate reality, an unknown Singaporean Investment Company made a move to take over Leyton Orient. They have injected £10M worth of fresh fund to elevate the squad, and have chosen me to take up a challenge in the lower leagues of English Football. Forget the glamour of the Champions League; I'm here to build a dynasty in the heart of East London!
