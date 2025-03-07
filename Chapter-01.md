@@ -15,9 +15,11 @@ Here's a summary of the comings and goings at Brisbane Road during the summer tr
 | **Outs (Permanent)** | Sam Howes (£150K), Noah Phillips (£250K), Darren Pratley (£89K), Jordan Brown (£850K), Tom James (£450K), Jordan Graham (£500K), Dan Happe (£700K), Dan Agyei (£550K), Jayden Sweeney (£530K) | Generated £4.07M in sales |
 | **Outs (Loans)** | Azeem Abdulai (Cambridge), Zech Obiero (USL Dunkerque), Charlie Pegrum (Northampton) | Youth development loans |
 
-You will notice that I have extensively exploited the free transfer mechanism to strengthen the squad. Many of those free players represnets their national team but play in a league that is not currently in the game. There are two downsides to this. First, the wage bill of these players are significantly higher than team average, which you will see in the squad table below. Second - and it is a game breaking factor - their player ratings (70+) are so much higher than the rest of the team (around 65). 
+### Exploiting Free Transfers: A Double-Edged Sword
 
-To balance out the fairness, I am thinking to let some of this OP players go at the first offer we receive from other teams.
+You'll notice that I extensively exploited the free transfer market to strengthen the squad. Many of these free agents are national team players who previously played in leagues not currently represented in the game. However, this approach comes with two significant downsides. First, their wage demands are substantially higher than the team average, as evident in the squad table below. Second, and more problematically from a gameplay perspective, their player ratings (70+) are significantly higher than the rest of the team (who average around 65).
+
+To maintain competitive balance and fairness, I plan to transfer out some of these overpowered players when we receive suitable offers from other clubs when we are in the January 2025 transfer windown.
 
 ## Current Squad
 
@@ -85,7 +87,7 @@ I'm no accountant, but I understand the importance of keeping the books balanced
 
 As of the time of the release of this Chapter 01, we are in mid-October in game. We have played 18 games so far, including 11 League One games, and 7 Cup ties or friendlies.
 
-The results have been encouraging so far! After 18 games, we boast a record of 14 wins, 2 draws, and just 2 losses. We are banging in the goals, with 26 scored, and a mean defense with only 3 conceded, the biggest win so far has been a 4-0 drubbing of Rotherham in August, but we suffered a 1-0 set back at Bolton in September.
+The results have been encouraging so far! We boast a record of 14 wins, 2 draws, and just 2 losses. We are banging in the goals, with 26 scored, and a mean defense with only 3 conceded, the biggest win so far has been a 4-0 drubbing of Rotherham in August, but we suffered a 1-0 set back at Bolton in September.
 
 ## What's Next?
 

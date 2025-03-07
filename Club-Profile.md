@@ -1,5 +1,8 @@
 ![Image 24: Leyton Orient](https://tmssl.akamaized.net//images/wappen/head/1150.png?lm=1485645647)
 # Leyton Orient
+
+`As of game date 13 Oct 2024`
+
 ## Profile
 *   **League:** League One
 *   **League Level:** Third Tier
@@ -24,13 +27,32 @@
 * **CB**: Defender
 * **GK**: Stopper goalkeeper
 
+```
+                            -ST-
+                        Advanced forward
+
+    -LM-                    -CAM-                  -RM-
+Inside forward          Shadow Striker          Inside forward
+
+            -CDM-                       -CDM-
+        Deeplying                       Holding 
+        playemaker                      midfielder
+
+    -LB-              -CB-       -CB-             -RB-
+    Full                Defenders               Attacking
+    back                                        wingback
+
+                            -GK-
+                        Stopper keeper
+```
+
 ## Squad Information
 
 *   **Total Market Value:** £57.8M
 *   **Squad Size:** 28
 *   **Average Age:** 23.54
 *   **Foreigners:** 8 (28.6%)
-*   **National Team Players:** 5
+*   **National Team Players:** 4
 *   **Average Overall Rating:** 66.5
 *   **Current Transfer Record:** £2.5M (Tyler Bindon from Reading)
 
@@ -92,16 +114,16 @@
 | --------------------------- | ---------------------- | ------------- | ------ |
 | Sam Howes                   | Northampton Town       | £150K         | 08 Jul |
 | Noah Phillips               | Harrogate Town         | £250K         | 11 Jul |
-| Darren Pratley              | FC Eindhoven           | £89K          | 11 Jul |
-| Jordan Brown                | Bradford               | £850K         | 18 Jul |
+| Darren Pratley              | FC Erzgebirge Aue      | £89K          | 11 Jul |
+| Jordan Brown                | Sipay Bodrum FK        | £850K         | 18 Jul |
 | Tom James                   | FC Lugano              | £450K         | 25 Jul |
 | Jordan Graham               | Paris FC               | £500K         | 27 Jul |
 | Dan Happe                   | USL Dunkerque          | £700K         | 11 Aug |
 | Dan Agyei                   | FC Sion                | £550K         | 22 Aug |
-| Jayden Sweeney              | FC Augsburg            | £530K         | 31 Aug |
-| Azeem Abdulai               | Cambridge United       | Loan          | 16 Jul |
-| Zech Obiero                 | USL Dunkerque          | Loan          | 18 Jul |
-| Charlie Pegrum              | Northampton Town       | Loan          | 19 Jul |
+| Jayden Sweeney              | FC Annecy              | £530K         | 31 Aug |
+| Azeem Abdulai               | Catanzaro              | Loan          | 13 Jul |
+| Zech Obiero                 | USL Dunkerque          | Loan          | 15 Jul |
+| Charlie Pegrum              | Northampton Town       | Loan          | 16 Jul |
 
 ### Transfer Balance
 
@@ -114,17 +136,32 @@
 
 ### Top Goalscorers
 
-| Player/Position | Goals |
+| Player | Goals |
 |---|---|
-|   |   |
-|   |   |
-|   |   |
+| Alexis Vega | 14 |
+| Florinel Coman | 3 |
+| Dele Alli | 2 |
+| Jamie Donley | 2 |
+| Sonny Perkins | 2 |
 
 
 ### Most Assists
 
-| Player/Position | Assists |
+| Player | Assists |
 |---|---|
-|   |   |
-|   |   |
-|   |   |
+| Aaron Nemane | 4 |
+| Alexis Vega | 3 |
+| Charlie Kelman | 3 |
+| Will Lankshear | 3 |
+| Dele Alli | 2 |
+
+
+### Player Ratings
+
+| Player | Rating |
+|---|---|
+| Josh Keeley | 7.66 |
+| Alexis Vega | 7.76 |
+| Jesús Angulo | 7.02 |
+| Florinel Coman | 7.01 |
+| Dele Alli | 7.03 |
