@@ -1,25 +1,32 @@
 ![Image 24: Leyton Orient](https://tmssl.akamaized.net//images/wappen/head/1150.png?lm=1485645647)
+
 # Leyton Orient
 
-`As of game date 13 Oct 2024`
+Last updated: `20250308 23:11 (UTC+8)`
+
+As of game date `13 Oct 2024`
 
 ## Profile
-*   **League:** League One
-*   **League Level:** Third Tier
-*   **Founded:** Jan 1, 1881
-*   **Nickname:** The O's
-*   **Address:** Brisbane Road, E10 5NF London, England
-*   **Website:** [www.leytonorient.com](www.leytonorient.com)
+
+* **League:** League One
+* **League Level:** Third Tier
+* **Founded:** Jan 1, 1881
+* **Nickname:** The O's
+* **Manager:** Filippo Inzaghi
+* **Address:** Brisbane Road, E10 5NF London, England
+* **Website:** [www.leytonorient.com](www.leytonorient.com)
 
 ### Stadium
 
-*   **Stadium Name:** Brisbane Road
-*   **Capacity:** 9,271 Seats
+* **Stadium Name:** Brisbane Road
+* **Capacity:** 9,271 Seats
 
 ## Tactics
 
 ### **Formation:** 4-2-3-1
-* **ST**: Poacher
+<!-- WIP: https://www.fctacticdb.com/ -->
+
+* **ST**: Advanced forward
 * **L/RM**: Inside forward (Attack)
 * **CAM**: Shadow striker
 * **CDM**: Deeplying playmaker / Holding midfielder pairing
@@ -48,13 +55,13 @@ Inside forward          Shadow Striker          Inside forward
 
 ## Squad Information
 
-*   **Total Market Value:** £57.8M
-*   **Squad Size:** 28
-*   **Average Age:** 23.54
-*   **Foreigners:** 8 (28.6%)
-*   **National Team Players:** 4
-*   **Average Overall Rating:** 66.5
-*   **Current Transfer Record:** £2.5M (Tyler Bindon from Reading)
+* **Total Market Value:** £57.8M
+* **Squad Size:** 28
+* **Average Age:** 23.54
+* **Foreigners:** 8 (28.6%)
+* **National Team Players:** 4
+* **Average Overall Rating:** 66.5
+* **Current Transfer Record:** £2.5M (Tyler Bindon from Reading)
 
 ### Squad List
 
@@ -88,7 +95,6 @@ Inside forward          Shadow Striker          Inside forward
 | Charlie Kelman        | ST    | RM      | 22  | 63             | £725K        | £5K     | Loan from Queens Park Rangers | 14/10/2020       |
 | Sonny Perkins         | ST    | RM      | 20  | 62             | £1.5M        | £4K   | Loan from Leeds United       | 19/07/2022       |
 | Will Lankshear        | ST    |         | 19  | 61             | £1.6M        | £29K    | Loan from Tottenham Hotspur  | 01/07/2023       |
-
 
 ## Transfers History
 
@@ -129,8 +135,8 @@ Inside forward          Shadow Striker          Inside forward
 
 | Transfer | Amount |
 |---|---|
-| Player Sale | £4,069,000 | 
-| Player Purchase | £3,675,524  | 
+| Player Sale | £4,069,000 |
+| Player Purchase | £3,675,524  |
 
 ## Performance
 
@@ -144,7 +150,6 @@ Inside forward          Shadow Striker          Inside forward
 | Jamie Donley | 2 |
 | Sonny Perkins | 2 |
 
-
 ### Most Assists
 
 | Player | Assists |
@@ -154,7 +159,6 @@ Inside forward          Shadow Striker          Inside forward
 | Charlie Kelman | 3 |
 | Will Lankshear | 3 |
 | Dele Alli | 2 |
-
 
 ### Player Ratings
 

@@ -7,6 +7,7 @@ Arriving in June 2024, I knew immediate action was needed. The squad required a 
 ## Transfer Activity
 
 Here's a summary of the comings and goings at Brisbane Road during the summer transfer window:
+
 | Transfer Type | Player Name(s) | Notes |
 | :------------ | :------------ | :------------ |
 | **Ins (Permanent)** | Aaron Nemane (£370K), Tyler Bindon (£2.5M) | Strategic paid transfers to strengthen key positions |
@@ -54,20 +55,19 @@ To maintain competitive balance and fairness, I plan to transfer out some of the
 | Sonny Perkins         | ST    | RM      | 20  | 62             | £1.5M        | £4K   | Loan from Leeds United       | 19/07/2022       |
 | Will Lankshear        | ST    |         | 19  | 61             | £1.6M        | £29K    | Loan from Tottenham Hotspur  | 01/07/2023       |
 
-
 ## Tactical Approach: The 4-2-3-1 meta
 
 We're employing a 4-2-3-1 formation, designed to be both defensively solid and creatively potent in attack. Here's a look at the key roles within the system:
 
-*   **Striker:** The focal point of the attack, tasked with leading the line, making runs in behind, and finishing chances.
-*   **Wingers (LM/RM):** Playing as Inside Forwards, they'll cut inside onto their stronger foot to create goal-scoring opportunities or provide through balls to the striker.
-*   **Central Attacking Midfielder (CAM):** The creative hub of the team, linking play between midfield and attack, providing assists, and contributing goals.
-*   **Central Defensive Midfielders (CDMs):** One CDM (the holding midfielder) providing defensive cover, winning back possession, and shielding the back four. The other CDM (roaming playmaker) tasked with creating chances and dictating tempo.
-*   **Fullbacks:** Providing width in attack and defensive solidity.
-*   **Center Backs:** Primarily focused on defending, winning aerial duels, and organizing the backline.
-*   **Goalkeeper:** Providing shot-stopping prowess and being a reliable last line of defense.
+* **Striker:** The focal point of the attack, tasked with leading the line, making runs in behind, and finishing chances.
+* **Wingers (LM/RM):** Playing as Inside Forwards, they'll cut inside onto their stronger foot to create goal-scoring opportunities or provide through balls to the striker.
+* **Central Attacking Midfielder (CAM):** The creative hub of the team, linking play between midfield and attack, providing assists, and contributing goals.
+* **Central Defensive Midfielders (CDMs):** One CDM (the holding midfielder) providing defensive cover, winning back possession, and shielding the back four. The other CDM (roaming playmaker) tasked with creating chances and dictating tempo.
+* **Fullbacks:** Providing width in attack and defensive solidity.
+* **Center Backs:** Primarily focused on defending, winning aerial duels, and organizing the backline.
+* **Goalkeeper:** Providing shot-stopping prowess and being a reliable last line of defense.
 
-## Financial Stability:
+## Financial Stability
 
 I'm no accountant, but I understand the importance of keeping the books balanced! Here's a simplified breakdown of our financial situation (after 18 games since taking charge):
 
@@ -93,4 +93,4 @@ The results have been encouraging so far! We boast a record of 14 wins, 2 draws,
 
 The journey is just beginning! The focus now is on maintaining our momentum, developing our young talent, and continuing to strengthen the squad in the January transfer window. The dream is promotion, and we're determined to make it a reality.
 
-Stay tuned for future updates, including match analysis, transfer news, and insights into our tactical approach. 
+Stay tuned for future updates, including match analysis, transfer news, and insights into our tactical approach.
