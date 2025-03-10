@@ -25,7 +25,7 @@ When I learnt Dele has signed with Como, I saw an opportunity. Not just for the 
 
 I have promptly sent a loan offer with buy option to Como for Dele, and it was accepted! Here at Brisbane Road, away from the intense spotlight of top-flight football, we will offer Dele something precious - a place where he can be the fulcrum of everything we're building.
 
-The early signs are promising. In just his first few appearances, Dele has already shown flashes of the creative genius that once made him one of England's brightest prospects. Within 36 appearances, which includes **3 MOTM** performance, he has contributed **5** goals and **7** assists, and an average performance rating of **7.08**.
+The early signs are promising. In just his first few appearances, Dele has already shown flashes of the creative genius that once made him one of England's brightest prospects. Within 36 appearances, which includes **2 MOTM** performance, he has contributed **3** goals and **5** assists, and an average performance rating of **7.11**.
 
 I am not expecting him to be the same player who lit up White Hart Lane. People change, evolve, face challenges. What the O's is offering is a supportive environment where he can rediscover his love for the game and rebuild his career at his own pace. The pressure of League One is different from the Premier League or Serie A. Here, he can focus on playing football and being a leader for our younger players.
 
@@ -55,7 +55,7 @@ Looking at their attributes and performances, it's clear why. These four players
 | Jesús Angulo | 26 | Mexico | 75 | £5,500,000 | £11,000 |
 | Erik Lira | 23 | Mexico | 74 | £6,500,000 | £9,000 |
 
-To put this in perspective, these players are performing exactly as their ratings would suggest - dominating matches in a way that feels almost unfair. They can easily dribble past opponents or outmuscle challenges, making our games feel less competitive than they should be at this level.
+To put this in perspective, these players are performing exactly as their ratings would suggest - dominating matches in a way that feels almost unfair. They can easily dribble past opponents or outmuscle challenges, making our games feel less competitive than they should be at this level. Alexis Vega for example has bagged **19** goals on his own!
 
 To maintain the challenge and immersion of this save, I've created a narrative where these players are becoming restless at Leyton Orient. In my story, they're pushing for moves to clubs that better match their abilities, even threatening to terminate their contracts if we can't arrange transfers by the end of January.
 
