@@ -20,7 +20,7 @@ Here's a summary of the comings and goings at Brisbane Road during the summer tr
 
 You'll notice that I extensively exploited the free transfer market to strengthen the squad. Many of these free agents are national team players who previously played in leagues not currently represented in the game. However, this approach comes with two significant downsides. First, their wage demands are substantially higher than the team average, as evident in the squad table below. Second, and more problematically from a gameplay perspective, their player ratings (70+) are significantly higher than the rest of the team (who average around 65).
 
-To maintain competitive balance and fairness, I plan to transfer out some of these overpowered players when we receive suitable offers from other clubs when we are in the January 2025 transfer windown.
+To maintain competitive balance and fairness, I plan to transfer out some of these overpowered players when we receive suitable offers from other clubs when we are in the January 2025 transfer window.
 
 ## Current Squad
 
@@ -65,7 +65,7 @@ We're employing a 4-2-3-1 formation, designed to be both defensively solid and c
 * **Central Defensive Midfielders (CDMs):** One CDM (the holding midfielder) providing defensive cover, winning back possession, and shielding the back four. The other CDM (roaming playmaker) tasked with creating chances and dictating tempo.
 * **Fullbacks:** Providing width in attack and defensive solidity.
 * **Center Backs:** Primarily focused on defending, winning aerial duels, and organizing the backline.
-* **Goalkeeper:** Providing shot-stopping prowess and being a reliable last line of defense.
+* **Goalkeeper:** Providing shot-stopping prowess and being a reliable last line of defence.
 
 ## Financial Stability
 
@@ -87,7 +87,11 @@ I'm no accountant, but I understand the importance of keeping the books balanced
 
 As of the time of the release of this Chapter 01, we are in mid-October in game. We have played 18 games so far, including 11 League One games, and 7 Cup ties or friendlies.
 
-The results have been encouraging so far! We boast a record of 14 wins, 2 draws, and just 2 losses. We are banging in the goals, with 26 scored, and a mean defense with only 3 conceded, the biggest win so far has been a 4-0 drubbing of Rotherham in August, but we suffered a 1-0 set back at Bolton in September.
+The results have been encouraging so far! We boast a record of 14 wins, 2 draws, and just 2 losses. We are banging in the goals, with 26 scored, and a mean defence with only 3 conceded, the biggest win so far has been a 4-0 drubbing of Rotherham in August, but we suffered a 1-0 set back at Bolton in September.
+
+Here below is a summary of the performance so far.
+
+![League Position and Form](Resources\Leyton_Orient_CM-20241013_1.png)
 
 ## What's Next?
 

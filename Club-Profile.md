@@ -29,7 +29,7 @@ As of game date `13 Oct 2024`
 * **ST**: Advanced forward
 * **L/RM**: Inside forward (Attack)
 * **CAM**: Shadow striker
-* **CDM**: Deeplying playmaker / Holding midfielder pairing
+* **CDM**: Deep lying playmaker / Holding midfielder pairing
 * **L/RB**: Fullback / Attacking wingback (situational)
 * **CB**: Defender
 * **GK**: Stopper goalkeeper
@@ -42,7 +42,7 @@ As of game date `13 Oct 2024`
 Inside forward          Shadow Striker          Inside forward
 
             -CDM-                       -CDM-
-        Deeplying                       Holding 
+        Deep lying                       Holding 
         playemaker                      midfielder
 
     -LB-              -CB-       -CB-             -RB-
