@@ -46,7 +46,7 @@ These players are dominating matches in a way that feels almost unfair. They can
 
 To maintain the challenge and immersion of this save, I've created a narrative where these players are becoming restless at Leyton Orient. In my story, they're pushing for moves to clubs that offer more challenges, even threatening to terminate their contracts if we can't arrange transfers by the end of January.
 
-I've already begun implementing this self-imposed challenge. We've arranged two deals: Florinel Coman will move to Birmingham City in exchange for Jay Stansfield, while Erik Lira will join Tottenham with Jamie Donley (currently our loanee) making his move permanent in return. These arrangements feel more appropriate for our level while maintaining the narrative integrity of our journey.
+I've already begun implementing this self-imposed challenge. We've arranged two deals: Florinel Coman will move to Birmingham City in exchange for Jay Stansfield; and Erik Lira will join Tottenham, and in return, Jamie Donley AND Josh Keeley (both currently our loanee) will make their move permanent. These arrangements feel more appropriate for our level while maintaining the narrative integrity of our journey.
 
 As for Vega and Angulo, I'll be looking to craft similar realistic solutions as we progress through the January window. This self-imposed restructuring should help maintain the authentic challenge of managing in League One while still keeping our promotion push exciting and believable.
 
