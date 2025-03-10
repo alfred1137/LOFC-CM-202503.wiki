@@ -1,7 +1,7 @@
 # The Rise of the O's: A Tale of Progress and Redemption
 
 It's 1st January 2025, marking the half way point of the season. Let's look at a review of how we have done so far:
-![League Position and Form](Resources\Leyton_Orient_CM-20250101_1.png)
+![League Position and Form](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Leyton_Orient_CM-20250101_1.png)
 
 As we reach the midway point of the 2024/25 season, the O's sits firmly on top of the table with **56 points** in hand, 4 points ahead of 2nd placed Birmingham City. We have recorded **17 wins, 5 draws, and 1 lost**. We are on track to earning the O's a promotion if we can keep our momentum going.
 
