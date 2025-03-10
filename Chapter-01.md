@@ -91,7 +91,7 @@ The results have been encouraging so far! We boast a record of 14 wins, 2 draws,
 
 Here below is a summary of the performance so far.
 
-![League Position and Form](Resources\Leyton_Orient_CM-20241013_1.png)
+![League Position and Form as of 13 Oct 2024](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Leyton_Orient_CM-20241013_1.png)
 
 ## What's Next?
 
