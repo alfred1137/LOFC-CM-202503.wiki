@@ -6,7 +6,7 @@ As we reach the midway point of the 2024/25 season, the O's sits firmly on top o
 
 The team has been exceptional at both ends of the pitch - clinical in attack while keeping clean sheets in most matches. Alexis Vega leads our scoring charts, Aaron Nemane provides the creativity, and loanee Will Lankshear has made valuable contributions. In goal, Josh Keeley has been outstanding, with Jamie Norman proving a capable deputy.
 
-![Will Lankshear MOTM Performance](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Lankshear_MOTM_20241221.png) ![Josh Keeley Clean Sheet](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Keeley_SNS_20241216.png)
+<img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Lankshear_MOTM_20241221.png" width="320"> <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Keeley_SNS_20241216.png" width="320">
 
 ## Dele's Redemption Arc
 
