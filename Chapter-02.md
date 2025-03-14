@@ -12,7 +12,7 @@ The team has been exceptional at both ends of the pitch - clinical in attack whi
 
 ## Dele's Redemption Arc
 
-When I learned Dele Alli was at Como 1907, I saw an opportunity for redemption. Having followed his journey at Tottenham - from winning PFA Young Player of the Year twice to his courageous revelations about childhood trauma and addiction battles - I felt he deserved another chance away from the spotlight.
+When I learnt about Dele Alli signing for Como 1907, I knew that was an opportunity - one for his redemption. Having followed his journey at Tottenham - from winning PFA Young Player of the Year twice to his courageous revelations about childhood trauma and addiction battles - I felt he deserved another chance away from the spotlight.
 
 And so I handed him a loan offer with option to make the move to Brisbane Road permanent. I am not expecting him to be the same player who lit up White Hart Lane. People change, evolve, face challenges. What the O's is offering is a supportive environment where he can rediscover his love for the game and rebuild his career at his own pace. The pressure of League One is different from the Premier League or Serie A. Here, he can focus on playing football and being a leader for our younger players. After a few rounds of negotiations, he accepted the move.
 
