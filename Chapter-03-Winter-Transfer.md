@@ -47,7 +47,7 @@ Fortunately, the Milan management agreed. They were heavily reliant on Rafael Le
 
 The O's were not done yet. The teams management knew the squad needed more depth, and they had a plan. The long standing partnership between the O's and Tottenham Hotspur comes to the rescue once again.
 
-While the two team were discussing the previously agreed exchange of Erik Lira for Jamie Donley and Josh Keeley, the also floated the idea of a loan spell for **Mikey Moore** and the transfer of **Luka Vušković**.
+While the two team were discussing the previously agreed exchange of Erik Lira for Jamie Donley and Josh Keeley, they also floated the idea of a loan spell for **Mikey Moore** and the transfer of **Luka Vušković**.
 
 <details>
   <summary>Loan of Mikey Moore　<sup>click to expand</sup></summary>
