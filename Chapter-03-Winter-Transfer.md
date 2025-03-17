@@ -90,7 +90,7 @@ A significant challenge was mitigating the impact of loanee recalls. However, we
 
 Ultimately, the January transfer window can be declared a resounding success. The club adeptly navigated potential disruptions, strategically rebalanced the squad, and emerged with reinforced depth and quality.  These astute moves have not only maintained the promotion push but have also positioned the O's for continued success in the second half of the season and beyond.
 
-### Summary of window
+### Summary of Transfers of Season 2024/2025
 
 ![Transfer History (Arrivals)](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/2025WinterTransfer_Ins.png)
 
