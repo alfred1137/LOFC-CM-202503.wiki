@@ -35,7 +35,7 @@ The chill of January seemed to seep into the training ground as **Alexis Vega** 
 
 ### A phone call home
 
-Inzaghi pondered Vega's request, an idea sparking in his mind. Leveraging his connections, he gave his old friends at Milan a call. After a few transfers, Zlatan Ibrahimović was on the line.
+Inzaghi pondered Vega's request, an idea sparking in his mind. Leveraging his connections, he gave his old friends at Milan a call. After a few transfers, **Zlatan Ibrahimović** was on the line.
 
 He proposed a deal: Vega in exchange for an experienced player, past his prime but still capable of contributing in the Championship. **Alessandro Florenzi** was the specific target.
 
@@ -49,15 +49,13 @@ The O's were not done yet. The teams management knew the squad needed more depth
 
 While the two team were discussing the previously agreed exchange of Erik Lira for Jamie Donley and Josh Keeley, the also floated the idea of a loan spell for **Mikey Moore** and the transfer of **Luka Vušković**.
 
-
 <details>
   <summary>Loan of Mikey Moore　<sup>click to expand</sup></summary>
 
 Mikey Moore, a 17-year-old English winger from Tottenham Hotspur, is considered one of the brightest prospects in English football. He has won it all at the U17 and U21 level, and has since then become Spurs' youngest-ever Premier League player. This impressive trajectory made securing his loan spell a straightforward decision for both clubs. It will provide him with valuable first-team experience and much needed reinforcement for the O's.
 
 </details>
-
-　
+<br>
 <details>
   <summary>Transfer of Luka Vušković　<sup>click to expand</sup></summary>
 
@@ -69,10 +67,8 @@ The O's will give Spurs priority for Vušković's transfer in future windows, sh
 
 </details>
 
-<br>
-The *anonymous* Singaporean Investment Company that is now the owner of Leyton Orient has also pull its weight. They have orchestrated a move for the 24-year-old Singaporean-Thai footballer **Ben Davis** at a fee of £250,000. They aimed at strengthening ties with Singapore and expanding the club's brand presence in Asia.
+The <i>anonymous</i> Singaporean Investment Company that is now the owner of Leyton Orient has also pulled its weight. They have orchestrated a move for the 24-year-old Singaporean-Thai footballer <b>Ben Davis</b> at a fee of £250,000. They aimed at strengthening ties with Singapore and expanding the club's brand presence in Asia.
 
-　
 <details>
   <summary>Acquisition of Ben Davis　<sup>click to expand</sup></summary>
 
@@ -84,8 +80,7 @@ In this alternate reality, however, Davis' home country granted him exemption fr
 
 </details>
 
-<br>
-Finally, Leyton Orient secured the signing of 66-rated Italian CDM **Luca Lipani** from Serie B side Sassuolo, in a deal worth £1.08 million plus Sean Clare.
+Finally, Leyton Orient secured the signing of 66-rated Italian CDM <b>Luca Lipani</b> from Serie B side Sassuolo, in a deal worth £1.08 million plus Sean Clare.
 
 ## Transfer Window: Mission Accomplished
 
@@ -97,6 +92,7 @@ Ultimately, the January transfer window can be declared a resounding success. Th
 
 ### Summary of window
 
-<div align="center">
-  <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/2025WinterTransfer_Ins.png" width="400"> <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/2025WinterTransfer_Outs.png" width="400">
-</div>
+![Transfer History (Arrivals)](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/2025WinterTransfer_Ins.png)
+
+![Transfer History (Departures)](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/2025WinterTransfer_Outs.png)
+
