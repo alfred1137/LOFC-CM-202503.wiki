@@ -92,7 +92,7 @@ Ultimately, the January transfer window can be declared a resounding success. Th
 
 ### Summary of Transfers of Season 2024/2025
 
-![Transfer History (Arrivals)](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/2025WinterTransfer_Ins.png)
+![Transfer History (Arrivals)](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/S2025Transfer_Ins.png)
 
-![Transfer History (Departures)](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/2025WinterTransfer_Outs.png)
+![Transfer History (Departures)](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/S2025Transfer_Outs.png)
 
