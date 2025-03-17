@@ -37,7 +37,7 @@ The chill of January seemed to seep into the training ground as **Alexis Vega** 
 
 Inzaghi pondered Vega's request, an idea sparking in his mind. Leveraging his connections, he gave his old friends at Milan a call. After a few transfers, **Zlatan Ibrahimović** was on the line.
 
-He proposed a deal: Vega in exchange for an experienced player, past his prime but still capable of contributing in the Championship. **Alessandro Florenzi** was the specific target.
+He proposed a deal: Vega in exchange for an experienced player, past his prime but still capable of contributing in League One and soon in the Championship. **Alessandro Florenzi** was the specific target.
 
 The departure of our loanees had left the O's with limited options at right-back. Inzaghi knew Milan had promising young talent in that position, and Florenzi had been sidelined since his cruciate ligament tear in July 2024.
 
@@ -72,7 +72,7 @@ The <i>anonymous</i> Singaporean Investment Company that is now the owner of Ley
 <details>
   <summary>Acquisition of Ben Davis　<sup>click to expand</sup></summary>
 
-IRL, Davis faced [challenges](https://mainstand.co.th/en/features/5/article/3158) with his home country. As a Singaporean male, he was required to serve two years of mandatory military service upon turning 18. Although he requested for deferment to pursue his football career was denied.
+IRL, Davis faced [challenges](https://mainstand.co.th/en/features/5/article/3158) with his home country. As a Singaporean male, he was required to serve two years of mandatory military service upon turning 18. He requested for deferment to pursue his football career but it was denied.
 
 In this alternate reality, however, Davis' home country granted him exemption from military duty and he represents the Singapore Nation Football Team. Coupled with his prior experience in England with Fulham's academy and Oxford United, Davis's versatility and experience made him an attractive prospect for Leyton Orient, aligning perfectly with the owners' vision of fostering a connection with the Singaporean fanbase and tapping into new revenue streams in the Asian market.
 
