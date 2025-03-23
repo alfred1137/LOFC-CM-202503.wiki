@@ -20,6 +20,8 @@ The rules are as follows:
 2. There must be a more *diverse age profile*.
 3. Priority should be given to players from the **British Isles** or the **Commonwealth**.
 
+<!--
+
 ## Squad Registration Rules
 
 Many leagues in Europe have introduced squad registration rules to promote locally developed players and restrict teams from spending excessively to bring in top players. 
@@ -48,3 +50,7 @@ A maximum of **5** foreign players are allowed.
 
 ### 3. U-21 Players (no limit)
 This rule allows for an unlimited number of U-21 players in the squad, encouraging the development and integration of young talent. It provides opportunities for promising young players to gain experience without any limitations on their nationalities or origin.
+
+## Placeholder
+
+-->

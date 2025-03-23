@@ -41,6 +41,8 @@ He proposed a deal: Vega in exchange for an experienced player, past his prime b
 
 The departure of our loanees had left the O's with limited options at right-back. Inzaghi knew Milan had promising young talent in that position, and Florenzi had been sidelined since his cruciate ligament tear in July 2024.
 
+![Inzaghi negotiating with Zlatan (AI impression)](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH03-zlatanMtg.png)
+
 Fortunately, the Milan management agreed. They were heavily reliant on Rafael Leão on the left wing, and Alexis Vega could provide valuable backup and competition. They quickly moved to convince Florenzi, and the deal was struck: Vega would head to Milan, with Florenzi joining Leyton Orient.
 
 ## Securing more reinforcements

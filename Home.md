@@ -1,6 +1,8 @@
 # Leyton Orient EA FC25 Career Mode
 
-Last updated: `20250308 22:51 (UTC+8)`
+Last updated: `20250323 17:20 (UTC+8)`
+
+![banner](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Banner.png)
 
 ## Introduction
 
