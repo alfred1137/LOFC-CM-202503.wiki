@@ -1,0 +1,22 @@
+---
+description: 
+globs: *.md
+alwaysApply: false
+---
+---
+description: Guidance on formatting names in blog articles
+globs: **/*.md
+alwaysApply: false
+---
+
+# Blog Article Name Formatting Guide
+
+This guide provides instructions on how to format names consistently in blog articles.
+
+## Club Names
+
+-   Use `Leyton Orient` and `the O's` interchangeably to refer to the club.
+
+## Individual Names
+
+-   Use italics for individual names, e.g., `*Dele Alli*`.

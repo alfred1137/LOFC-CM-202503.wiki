@@ -1,4 +1,4 @@
-# Chapter 05: Double Delight!
+# Double Delight!
 
 ## The Final Whistle Blows: Inzaghi's Debut Season Ends in Glory
 
