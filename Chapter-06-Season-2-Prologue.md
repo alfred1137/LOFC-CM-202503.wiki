@@ -1,6 +1,6 @@
 # Readying for the Championship Challenge
 
-Promotion to the Championship brings new challenges, not just on the pitch but also in squad building. To enhance the realism and difficulty of this save as we step up to the second tier, I've decided to implement a custom set of squad registration rules.
+The Championship is here! And with it comes a whole new level of challenge. This chapter kicks off Season 2 by showcasing our fresh new kits for the 2025/26 campaign and diving into the custom squad registration rules I'm implementing to make this save even more realistic (and difficult!). Get ready for the ride!
 
 ## Leyton Orient Unveils Stunning 2025/26 Kit Collection!
 
