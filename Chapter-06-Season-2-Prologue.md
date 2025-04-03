@@ -20,12 +20,10 @@ Embrace tradition with our signature red and white stripes! This kit pays homage
   </div>
 </details>
 
-**Key Features:**
+#### Key Features
 
 *   **Classic Look:** Bold, vertical red and white stripes – instantly recognisable.
 *   **Commanding Presence:** Striking red sleeves that stand out on the pitch.
-*   **Club Pride:** The Leyton Orient crest, proudly displayed on the upper left chest.
-*   **Valued Partnership:** Featuring the 'EASTDIL SECURED' sponsor logo.
 
 ### The Striking Away Kit: Gold Standard Performance
 
@@ -39,12 +37,10 @@ Make a statement on the road with our sleek black and gold away kit. This design
   </div>
 </details>
 
-**Key Features:**
+#### Key Features
 
-*   **Elegant Contrast:** A dominant gold jersey paired with sleek black sleeves.
+*   **Elegant Contrast:** A dominant black and gold jersey.
 *   **Modern Flair:** A stylized, dark gold slash with gradient stripes adds a dynamic edge.
-*   **Club Pride:** The Leyton Orient crest, proudly displayed on the upper left chest.
-*   **Valued Partnership:** Featuring the 'EASTDIL SECURED' sponsor logo.
 
 ### The Electric Keeper Kit: Command the Area
 
@@ -58,14 +54,10 @@ Our goalkeeper will stand out between the posts in this vibrant pink and purple 
   </div>
 </details>
 
-**Key Features:**
+#### Key Features
 
 *   **Unique Style:** A vibrant pink base colour featuring a subtle pattern.
-*   **Peak Performance:** Long sleeves designed for maximum coverage and agility.
 *   **Distinctive Touch:** A regal purple collar adds a touch of class.
-*   **Club Pride:** The Leyton Orient crest, proudly displayed on the upper left chest.
-*   **Valued Partnership:** Featuring the 'EASTDIL SECURED' sponsor logo.
-
 
 ## Custom Squad Registration Rules: Raising the Bar
 
