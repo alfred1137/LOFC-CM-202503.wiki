@@ -6,9 +6,7 @@ Promotion to the Championship brings new challenges, not just on the pitch but a
 
 Get ready to cheer on the O's in style! As we gear up for the Championship, we're thrilled to present our brand-new "Fantasy Kit" collection for the 2025/26 season. These aren't just kits; they're a statement of our ambition, a nod to our heritage, and a symbol of our unwavering commitment to success on this exciting new stage. Prepare to be captivated!
 
-<div align="center">
-  ![Leyton Orient 2025/26 Kit Collection](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06/Kit2526-Poster.png)
-</div>
+![Leyton Orient 2025/26 Kit Collection](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06NewSeason/Kit2526-Poster.png)
 
 ### The Iconic Home Kit: A Timeless Classic
 
@@ -18,7 +16,7 @@ Embrace tradition with our signature red and white stripes! This kit pays homage
   <summary>Home Kit 2025/26　<sup>click to expand</sup></summary>
 
   <div align="center">
-    <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06/Home2526-Poster.png" width="600">
+    <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06NewSeason/Home2526-Poster.png" width="600">
   </div>
 </details>
 
@@ -37,7 +35,7 @@ Make a statement on the road with our sleek black and gold away kit. This design
   <summary>Away Kit 2025/26　<sup>click to expand</sup></summary>
 
   <div align="center">
-    <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06/Away2526-Poster.png" width="600">
+    <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06NewSeason/Away2526-Poster.png" width="600">
   </div>
 </details>
 
@@ -56,7 +54,7 @@ Our goalkeeper will stand out between the posts in this vibrant pink and purple 
   <summary>Goalie Kit 2025/26　<sup>click to expand</sup></summary>
 
   <div align="center">
-    <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06/Goalie2526-Poster.png" width="600">
+    <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06NewSeason/Goalie2526-Poster.png" width="600">
   </div>
 </details>
 
