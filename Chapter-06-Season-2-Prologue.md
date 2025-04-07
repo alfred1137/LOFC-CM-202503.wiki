@@ -13,14 +13,14 @@ Get ready to cheer on the O's in style! As we gear up for the Championship, we'r
 Embrace tradition with our signature red and white stripes! This kit pays homage to our rich history while embodying the passion and energy of the Leyton Orient faithful. It's the look we'll carry with pride at Brisbane Road.
 
 <details>
-  <summary>Home Kit 2025/26　<sup>click to expand</sup></summary>
+  <summary>👚 Home Kit 2025/26　<sup>click to expand</sup></summary>
 
   <div align="center">
     <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06NewSeason/Home2526-Poster.png" width="600">
   </div>
 </details>
 
-#### Key Features
+**Key Features**
 
 *   **Classic Look:** Bold, vertical red and white stripes – instantly recognisable.
 *   **Commanding Presence:** Striking red sleeves that stand out on the pitch.
@@ -30,14 +30,14 @@ Embrace tradition with our signature red and white stripes! This kit pays homage
 Make a statement on the road with our sleek black and gold away kit. This design exudes confidence and sophistication, reflecting our determination to conquer every challenge the Championship throws our way.
 
 <details>
-  <summary>Away Kit 2025/26　<sup>click to expand</sup></summary>
+  <summary>👚 Away Kit 2025/26　<sup>click to expand</sup></summary>
 
   <div align="center">
     <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06NewSeason/Away2526-Poster.png" width="600">
   </div>
 </details>
 
-#### Key Features
+**Key Features**
 
 *   **Elegant Contrast:** A dominant black and gold jersey.
 *   **Modern Flair:** A stylized, dark gold slash with gradient stripes adds a dynamic edge.
@@ -47,14 +47,14 @@ Make a statement on the road with our sleek black and gold away kit. This design
 Our goalkeeper will stand out between the posts in this vibrant pink and purple kit. This bold design ensures our last line of defence commands attention and inspires confidence.
 
 <details>
-  <summary>Goalie Kit 2025/26　<sup>click to expand</sup></summary>
+  <summary>👚 Goalie Kit 2025/26　<sup>click to expand</sup></summary>
 
   <div align="center">
     <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH06NewSeason/Goalie2526-Poster.png" width="600">
   </div>
 </details>
 
-#### Key Features
+**Key Features**
 
 *   **Unique Style:** A vibrant pink base colour featuring a subtle pattern.
 *   **Distinctive Touch:** A regal purple collar adds a touch of class.

@@ -50,15 +50,15 @@ Amidst the departures, there was positive movement. Last season, we secured loan
 
 The first order of business for *Filippo Inzaghi*, was to activate these clauses and make their moves permanent. Bringing *Dele*, *Moore* and *Lankshear* back to Brisbane Road provides crucial continuity and firepower as we embark on our Championship adventure.
 
+In addition to the above, We welcomed several new faces to Brisbane Road, bolstering our ranks for the challenges ahead:
+
+![2025/08 Transfer Round-up](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH07S2Summer/202508-Transfer_Ins.png)
+
 ### *Dele Alli*: Loan Star Shines Bright
 
 *Dele Alli*'s loan spell was nothing short of sensational. As captain, he led the team in 41 games, earning an impressive 6 Man of the Match awards. His contributions on the pitch were equally significant, with 5 goals and 6 assists.
 
 Thanks to EA's new dynamic potential feature, *Dele*'s remarkable resurgence was duly recognized with a **+6** potential boost. At 29 years old, he's not just spearheading **Leyton Orient**'s charge to the top flight; he might just be mounting a final push for a coveted spot in the national team.
-
-In addition to the above, We welcomed several new faces to Brisbane Road, bolstering our ranks for the challenges ahead:
-
-![2025/08 Transfer Round-up](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH07S2Summer/202508-Transfer_Ins.png)
 
 ## Pre-Season and Tactical Adjustments
 
