@@ -11,6 +11,9 @@ alwaysApply: false
 
 # Blog Post Style Guide
 
+## Lanugage
+*   Write in British English.
+
 ## Tone
 
 *   **Enthusiastic and Engaging:** Maintain an enthusiastic and engaging tone to captivate readers.
@@ -45,6 +48,13 @@ alwaysApply: false
         Mikey Moore, a 17-year-old English winger from Tottenham Hotspur, is considered one of the brightest prospects in English football. He has won it all at the U17 and U21 level, and has since then become Spurs' youngest-ever Premier League player. This impressive trajectory made securing his loan spell a straightforward decision for both clubs. It will provide him with valuable first-team experience and much needed reinforcement for the O's.
         </details>
         ````
+*   **Images:**
+    *   path to images in cloud storage are rooted at `https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/`
+    *   This is instead of local path `./Resources`
+    *   Example:
+    `.\Resources\Banner.png` is available at `https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Banner.png`
+    `D:\Git\LOFC-CM-202503.wiki\Resources\CH05\01.png` is at `https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH05/01.png`
+    and so on
 
 ## Best Practices
 

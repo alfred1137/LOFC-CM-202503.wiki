@@ -16,7 +16,11 @@ More details on this can be found in [Chapter 02](https://github.com/alfred1137/
 
 The rules are as follows:
 
-1. Player ratings must be below **70** (the average rating at Championship level) at the time of signing.
+Last updated: `20250405 09:10 (UTC+8)`
+
+As of game date `1 Aug 2025`
+
+1. Player ratings must be below **74** (the average rating across Premier League and Championship) at the time of signing.
 2. There must be a more *diverse age profile*.
 3. Priority should be given to players from the **British Isles** or the **Commonwealth**.
 
