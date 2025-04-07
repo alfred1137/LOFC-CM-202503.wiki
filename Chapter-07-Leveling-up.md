@@ -62,7 +62,13 @@ Thanks to EA's new dynamic potential feature, *Dele*'s remarkable resurgence was
 
 ## Pre-Season and Tactical Adjustments
 
-Pre-season was used to integrate the new signings and refine our tactical approach for the Championship. We focused on maintaining our attacking philosophy while improving our defensive solidity. The Championship is a demanding league, and we'll need to be adaptable and resilient to compete effectively. Our aim is to establish ourselves in the division and build a foundation for future success.
+Pre-season was used to integrate the new signings and refine our tactical approach for the Championship. 
+
+We focused on maintaining our attacking philosophy while improving our defensive solidity. Unfortunately, we didn't win the pre-season trophy; but progress in integrating the new player is clear.
+
+![Pre-Season social media post](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH07S2Summer/s2preseason.png)
+
+The Championship is a demanding league, and we'll need to be adaptable and resilient to compete effectively. Our aim is to establish ourselves in the division and build a foundation for future success.
 
 ## The Journey Continues...
 
