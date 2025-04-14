@@ -8,7 +8,7 @@ I'm proud to present our squad for the 2025/26 season. We've maintained our trus
 
 ![Squad Overview](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH08/squad-20251102.png)
 
-Our attacking prowess centres around the dynamic partnership between striker *Ryan Stansfield* and shadow striker *Dele Alli*. This lethal combination has become the cornerstone of our offensive strategy. 
+Our attacking prowess centres around the dynamic partnership between striker *Jay Stansfield* and shadow striker *Dele Alli*. This lethal combination has become the cornerstone of our offensive strategy. 
 
 Supporting this duo, we've deployed two attacking midfielders who operate brilliantly in the half spaces, creating a fluid and unpredictable attacking system that consistently challenges opposition defences.
 

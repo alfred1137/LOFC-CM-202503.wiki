@@ -2,14 +2,14 @@
 
 # Leyton Orient
 
-Last updated: `20250317 17:27 (UTC+8)`
+Last updated: `20250414 12:36 (UTC+8)`
 
-As of game date `02 Feb 2025`
+As of game date `02 Nov 2025`
 
 ## Profile
 
-* **League:** League One
-* **League Level:** Third Tier
+* **League:** EFL Championship
+* **League Level:** Second Tier
 * **Founded:** Jan 1, 1881
 * **Nickname:** The O's
 * **Manager:** Filippo Inzaghi
@@ -55,54 +55,52 @@ Inside forward          Shadow Striker          Inside forward
 
 ## Squad Information
 
-* **Total Market Value:** £33.8M
-* **Squad Size:** 22
-* **Average Age:** 22.92
-* **Foreigners:** 14 (58.3%)
+* **Total Market Value:** £84.275M
+* **Squad Size:** 29
+* **Average Age:** 23.45
+* **Foreigners:** 6
 * **National Team Players:** 4
-* **Average Overall Rating:** 67.1
-* **Current Transfer Record:** £13.5M eq (Alexis Vega in exchange for **Alessandro Florenzi** from Milan)
+* **Average Overall Rating:** 67.41 (up from 67.1)
+* **Current Transfer Record:** £13.5M (Alexis Vega in exchange for **Alessandro Florenzi** from **AC Milan**)
 
 ### Squad List
-
 | NAME                   | AGE | POS | ALT POS   | NATIONALITY         | OVR | Market Value | Wage    | REMARKS                         |
 |------------------------|-----|-----|-----------|----------------------|-----|--------------|---------|---------------------------------|
-| Aaron Nemane           | 27  | RM  | RB        | France               | 68  | £1,100,000   | £7,000  |                                 |
-| Alessandro Florenzi     | 33  | RB  | LB        | Italy                | 75  | £2,200,000   | £2,000  |                                 |
-| Ben Davis              | 24  | LM  | CAM/CM    | Singapore            | 69  | £1,900,000   | £3,000  |                                 |
-| Bogdan Mykhailichenko | 27  | LB  |           | Ukraine              | 72  | £1,900,000   | £7,000  |                                 |
-| Brandon Cooper         | 25  | CB  |           | Wales                | 65  | £675,000     | £5,000  |                                 |
-| Dele Alli              | 28  | CM  | CAM       | England              | 75  | £6,000,000   | £20,000 | On loan from Como 1907           |
-| Dominic Ball           | 29  | CDM | CM        | England              | 66  | £750,000     | £6,000  |                                 |
-| Elijah Just            | 24  | RW  | CAM/LW    | New Zealand          | 67  | £1,900,000   | £2,000  |                                 |
-| Ethan Galbraith         | 23  | CAM | CM/RB     | Northern Ireland     | 68  | £1,500,000   | £5,000  |                                 |
-| Harry Myers            | 16  | RM  | ST/LM     | England              | 61  | £2,000,000   | £3,000  | Club trained, on loan             |
-| James Wilson           | 17  | ST  |           | Scotland             | 61  | £700,000     | £3,100  |                                 |
-| Jamie Donley           | 20  | CAM | ST        | England              | 65  | £1,600,000   | £6,000  |                                 |
-| Jamie Norman           | 16  | GK  |           | England              | 51  | £600,000     | £2,000  | Club trained                     |
-| Jay Stansfield         | 22  | ST  | CAM/LM    | England              | 71  | £3,600,000   | £9,000  |                                 |
-| Josh Keeley            | 21  | GK  |           | Republic of Ireland  | 66  | £1,700,000   | £1,900  |                                 |
-| Kristofer Horvath      | 13  | RM  | CAM       | Hungary              | 69  | £1,800,000   | £4,000  | Free agent                        |
-| Lewis Warrington       | 22  | CDM | CM        | England              | 68  | £2,000,000   | £4,000  |                                 |
-| Luka Vušković          | 17  | CB  |           | Croatia              | 70  | £3,200,000   | £3,000  |                                 |
-| Mihály Kata            | 22  | CM  | CDM       | Hungary              | 72  | £4,100,000   | £10,000 |                                 |
-| Mikey Moore            | 17  | LM  |           | England              | 70  | £3,400,000   | £24,000 | On loan from Tottenham Hotspur |
-| Ollie O'Neill          | 22  | LM  | RM        | Republic of Ireland  | 66  | £1,600,000   | £4,000  |                                 |
-| Omar Beckles           | 33  | CB  |           | Grenada              | 64  | £275,000     | £5,000  |                                 |
-| Tyler Bindon           | 20  | CB  | RB        | New Zealand          | 69  | £3,100,000   | £3,000  |                                 |
-| Will Landshear         | 19  | ST  |           | England              | 62  | £1,100,000   | £29,000 | On loan from Tottenham Hotspur |
+| *Aaron Nemane*           | 27  | RM  | RB        | France               | 68  | £1,100,000   | £7,000  |                                 |
+| *Alessandro Florenzi*     | 34  | RB  | LB        | Italy                | 72  | £750,000   | £9,000  |                                 |
+| *Alexis Gutiérrez*	| 25  | CM  | LM/RM	| Mexico	| 72	| £3,700,000	| £10,000  |                                 |
+| *Alfie Bradbury*	| 18	| CDM	| 	| England	| 61	| £1,500,000	| £2,000	|                                 |
+| *Alfie Dorrington*	| 20	| CB	| 	| England	| 63	| £1,700,000	| £6,000	|                                 |
+| *Ben Davis*              | 24  | LM  | CAM/CM    | Singapore            | 70  | £1,900,000   | £2,000  |                                 |
+| *Brandon Cooper*         | 25  | CB  |           | Wales                | 66  | £725,000     | £5,000  |                                 |
+| *Colin Kleine-Bekel*	| 22	| CB	| 	| Germany	| 69	| £2,400,000	| £7,000	|                                 |
+| *Dele Alli*              | 29  | CM  | CAM       | England              | 76  | £7,000,000   | £20,000 |                                 |
+| *Dominic Ball*           | 30  | CDM | CM        | England              | 67  | £400,000     | £6,000  |                                 |
+| *Ethan Galbraith*         | 24  | CAM | CM/RB     | Northern Ireland     | 70  | £1,800,000   | £5,000  |                                 |
+| *Guille Rosas*	| 25	| RB	| RM	| Spain	| 70	| £1,500,000	| £12,000	|                                 |
+| *Harry Myers*            | 17  | RM  | ST/LM     | England              | 68  | £6,000,000   | £3,000  | Club trained             |
+| *James Wilson*           | 18  | ST  |           | Scotland             | 64  | £1,300,000   | £3,000  |                                 |
+| *Jamie Donley*           | 20  | CAM | ST        | England              | 70  | £3,400,000   | £16,000  |                                 |
+| *Jamie Norman*           | 17  | GK  |           | England              | 58  | £950,000     | £600  | Club trained                     |
+| *Jay Stansfield*         | 22  | ST  | CAM/LM    | England              | 73  | £15,000,000   | £9,000  |                                 |
+| *Jayden Meghoma*	| 19	| LB	| 	| England	| 63	| £1,800,000	| £12,000	|                                 |
+| *Josh Keeley*            | 22  | GK  |           | Republic of Ireland  | 69  | £6,000,000   | £2,000  |                                 |
+| *Krisztofer Horváth*	| 23	| LM	| RM/CAM	| Hungary	| 71	| £1,900,000	| £7,000	|                                 |
+| *Lewis Warrington*       | 22  | CDM | CM        | England              | 70  | £1,700,000   | £4,000  |                                 |
+| *Luca Lipani*	| 20	| CDM	| CM	| Italy	| 70	| £2,100,000	| £5,000	|                                 |
+| *Luka Vušković*          | 18  | CB  |           | Croatia              | 72  | £11,500,000   | £7,000  |                                 |
+| *Mikey Moore*            | 18  | CAM | LM        | England              | 71  | £7,500,000   | £18,000 |                                 |
+| *Ollie O'Neill*          | 22  | LM  | RM        | Republic of Ireland  | 69  | £2,000,000   | £4,000  |                                 |
+| *Omar Beckles*           | 33  | CB  |           | Grenada              | 61  | £250,000     | £5,000  |                                 |
+| *Omari Kellyman*	| 19	| CAM	| RM	| England	| 66	| £3,200,000	| £24,000	| Loaned out                                |
+| *Peyton Miller*	| 17	| LB	| 	| United States	| 63	| £2,400,000	| £3,000	|                                 |
+| *Will Lankshear*         | 20  | ST  |           | England              | 64  | £2,800,000   | £22,000 |                                 |
 
 ## Top Transfers
 
-![Top Transfers](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/S2025Transfer_Top.png)
-
-### Transfer Balance
-
-| Transfer | Amount |
-|---|---|
-| Player Sale | £6,039,000 |
-| Player Purchase | £28,736,924  |
+<div align="center">
+  <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH07S2Summer/202508-Transfer_Ins.png" width="400"> <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH07S2Summer/202508-Transfer_Outs.png" width="400"></div>
 
 ## Performance
 
-![Player performance](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/Leyton_Orient_CM-20250202_1.png)
+![Player performance](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH08/stat-20251102.png)
