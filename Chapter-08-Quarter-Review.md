@@ -18,6 +18,8 @@ Supporting this duo, we've deployed two attacking midfielders who operate brilli
 
 We currently sit in 7th place with 22 points from 13 matches, having recorded 7 wins, 1 draw, and 5 losses. Our goal difference stands at +1, with 17 goals scored and 16 conceded.
 
+![A peek into the dressing room](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH08/SeasonDeco-2.png)
+
 It's worth noting that our loss ratio has increased significantly compared to last season, highlighting the step up in quality that the Championship presents.
 
 **Sheffield United** currently top the league with 31 points, setting the pace for the rest of us. The teams ahead of us in the table are:
@@ -66,6 +68,10 @@ At just 18 years old, *Moore* has shown maturity beyond his years, contributing 
 *Josh Keeley*: The Wall
 
 Our defensive record has been bolstered significantly by *Keeley* between the sticks. With 9 clean sheets in 17 matches and an impressive average rating of 7.05, he's been the foundation upon which our defensive stability has been built. His shot-stopping abilities have saved us countless points already this season.
+
+<div align="center">
+  <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH08/SeasonDeco-1.png" width="800">
+</div>
 
 *Dele Alli*: The Experienced Head
 
