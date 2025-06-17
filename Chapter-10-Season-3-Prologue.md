@@ -35,34 +35,34 @@ As *Dele* chatted with *Inzaghi*, it's clear his career focus is now firmly set 
 
 The wait is over, **O's** faithful!
 
-![Sneak peek](mdc:https:/github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/CH10-1.png)
+![Sneak peek](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/CH10-1.png)
 
 With a fresh season on the horizon, it's time to unveil the threads that will adorn our heroes as they battle for Premier League glory – our stunning new kit for the 2026/27 campaign! Crafted with precision and pride, these kits embody the spirit and ambition of **Leyton Orient**.
 
 Prepare to be captivated by the full collection:
 
-![Kit Preview](mdc:https:/github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/Kit2627-preview.png)
+![Kit Preview](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/Kit2627-preview.png)
 
 Now, let's take a closer look at each masterpiece that our squad will wear with pride:
 
 ### The Home Kit: A Timeless Classic, Reimagined!
 Our new home kit is a powerful nod to tradition, reimagined for a new era of success. The iconic red and white stripes boldly stand out, a beacon of our unwavering identity. Designed for both performance and passion, this kit will inspire fear in our opponents and pride in every **O's** supporter.
 
-![Home Kit](mdc:https:/github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/home2627-promo.png)
+![Home Kit](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/home2627-promo.png)
 
 ### The Away Kit: Striking Out in Style!
 Venturing beyond Brisbane Road, our away kit offers a fresh and distinctive look. The deep emerald green, accented with subtle detailing, exudes confidence and sophistication. This kit is built for breaking barriers and making a statement on the road, ensuring **the O's** stand out in every away fixture.
 
-![Away Kit](mdc:https:/github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/away2627-promo.png)
+![Away Kit](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/away2627-promo.png)
 
 ### The Goalkeeper Kit: Our Last Line of Defence, Dressed for Dominance!
 Guardians of the net, prepare for battle in our formidable new goalkeeper kit! This striking gold and white design, with its dynamic patterns, reflects the agility and command of our shot-stoppers. It's a kit designed to intimidate attackers and inspire confidence, ensuring our last line of defence is always dressed for dominance.
 
-![Goalie Kit](mdc:https:/github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/goalie2627-promo.png)
+![Goalie Kit](https://www.github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/goalie2627-promo.png)
 
 ## Conclusion
 An exciting new season lies ahead, full of challenges and opportunities, and we're more ready than ever to make our mark! The pre-season has been nothing short of spectacular, culminating in a dominant display to lift the pre-season cup. This early silverware is a clear indicator of our intent and the incredible progress we've made as a squad.
 
 We're buzzing with confidence, and the camaraderie within the team is at an all-time high. Every player, every member of the coaching staff, and every single one of you, **O's** faithful, shares the same ambition: to storm the Championship and secure that coveted automatic promotion spot. The dream is alive, and we're determined to make it a reality!
 
-![Pre-season Cup Winners](mdc:https:/github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/CH10-2.png)
+![Pre-season Cup Winners](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/CH10-2.png)
