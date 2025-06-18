@@ -1,18 +1,38 @@
 # Season 3 Prologue
 
 ## Introduction
-Welcome back, **O's** fans! As we embark on our second season in the Championship, the board's expectations are sky-high following our incredible performance last season. Our primary objective for this year is clear: secure automatic promotion to the Premier League and reach the semi-finals in one of the domestic cups. It's certainly not an easy feat!
+As we march into our second Championship season, the board's expectations are soaring after last season's incredible journey! *Filippo Inzaghi* faces a formidable challenge with a set of season objectives that truly reflect our ambition:
 
-Many clubs are already eyeing our top-performing players, and depending on who gets poached, we'll need to find suitable replacements. Beyond that, a significant squad strengthening is essential if we're to truly charge for Premier League glory!
+1.  Secure automatic promotion to the Premier League.
+2.  Reach the semi-finals in one of the domestic cups.
+
+This marks a significant step up from last year's mid-table objective, highlighting the scale of the task ahead!
 
 ## Player Upgrades
-As the new season dawns, *Inzaghi* eagerly delved into the updated player ratings – a true testament to the hard work and dedication of our squad! 
+With the new season dawning, *Inzaghi* eagerly delved into the updated player ratings – a true testament to the hard work and dedication of our squad! 
 
-EA FC25 Career Mode's dynamic player potential has truly blessed **the O's**, with individual player performance and ability now reflected in their refreshed overalls. 
+EA FC 25 Career Mode's dynamic player potential has truly blessed **the O's**, with individual player performance and ability now reflected in their refreshed overalls. 
 
-The standout story has to be *Will Lankshear*! Our prolific striker has exploded onto the scene, his overall rating surging from a promising 67 to an incredible 79! This massive leap confirms what we already knew – *Lankshear* is ready to lead the line and strike fear into Championship defences.
+The standout story has to be *Will Lankshear*! Our prolific striker has exploded onto the scene, his overall rating surging from a promising 67 to an incredible 79 (+12!) in the last 12 months! 
 
-We've seen a fantastic collective surge across the squad. *Peyton Miller*'s dynamic play has been rewarded, jumping from 65 to 72, while *Omari Kellyman* (away on loan last season, 66 to 69), *Mikey Moore* (74 to 76), *Marko Stamenic* (77 to 78), *Luka Vušković* (75 to 76), *Jamie Norman* (61 to 65), *Jamie Donley* (72 to 73), and *Harrison Armstrong* (away on loan last season, 66 to 70) have all seen significant improvements. This isn't just about numbers; it's about our core players maturing, gelling, and proving they have what it takes to compete at the highest level. These upgrades are a huge confidence boost and set the stage for an electrifying season!
+This massive leap confirms what we already knew – *Lankshear* is ready to lead the line and strike fear into Championship defences.
+
+We've seen a fantastic collective surge across the squad, with several players seeing improvements in their overall ratings:
+
+*   *Peyton Miller*: 65 to 72 (+7)
+*   *Jamie Norman*: 61 to 65 (+4)
+*   *Harrison Armstrong* (away on loan last season): 66 to 70 (+4)
+*   *Omari Kellyman* (away on loan last season): 66 to 69 (+3)
+*   *Mikey Moore*: 74 to 76 (+2)
+*   *Marko Stamenic*: 77 to 78 (+1)
+*   *Luka Vušković*: 75 to 76 (+1)
+*   *Jamie Donley*: 72 to 73 (+1)
+
+Crucially, the most significant improvements have come from our youngest players, who are rapidly catching up to the rest of the squad and are now valid competitors for starting spots, not just backups. 
+
+Slightly older players like *Jamie Donley* and *Marko Stamenic* need to continue to raise the bar to push the team forward.
+
+The improvement aren't just about numbers; they about our players maturing, gelling, and proving they have what it takes to compete at the highest level. These upgrades are a huge confidence boost and set the stage for an electrifying season! 
 
 ## Other Notable Player Movements
 The end of an era: our stalwart defender, *Omar Beckles*, has retired from professional football.
@@ -20,9 +40,9 @@ The end of an era: our stalwart defender, *Omar Beckles*, has retired from profe
 <details>
   <summary>About *Omar Beckles* <sup>click to expand</sup></summary>
 
-*Omar Beckles* is an English-born professional footballer of Grenadian descent. He played as a defender for **Leyton Orient** in EFL League One. Born on 25 October 1991 in Leytonstone, London, *Beckles* enjoyed a diverse club career spanning Spain, non-league English football, and the English Football League, with notable stints at **Aldershot Town**, **Accrington Stanley**, **Shrewsbury Town**, and **Crewe Alexandra**.
+*Omar Beckles* is an English-born professional footballer of Grenadian descent. He played as a defender for **Leyton Orient** in EFL League One at the time of Inzaghi's appointment. Born on 25 October 1991 in Leytonstone, London, *Beckles* enjoyed a diverse club career spanning Spain, non-league English football, and the English Football League. He was the veteran in the club and a leader in the dressing room.
 
-Throughout his time with **the O's** in this save, *Beckles* has been an absolute rock at the back. Despite his overall rating seeing a natural decline over the past two seasons, his presence remained commanding, consistently winning crucial headers and providing invaluable leadership to our defence.
+Throughout his time with **the O's** in this save, *Beckles* has been a solid rotation option at the back. Despite his overall rating seeing a natural decline over the past two seasons, his presence remained commanding, consistently winning crucial headers and providing invaluable leadership to our defence.
 </details>
 
 On the other hand, *Dele Alli* has passed his prime despite all the attention he's received and can no longer improve. 
@@ -33,13 +53,13 @@ As *Dele* chatted with *Inzaghi*, it's clear his career focus is now firmly set 
 
 ## New Season Kit: Unveiling Our 2026/27 Armour!
 
-The wait is over, **O's** faithful!
+The wait is finally over, **O's** faithful! Get ready to feast your eyes on the threads that will carry us into the Premier League!
 
 ![Sneak peek](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/CH10-1.png)
 
-With a fresh season on the horizon, it's time to unveil the threads that will adorn our heroes as they battle for Premier League glory – our stunning new kit for the 2026/27 campaign! Crafted with precision and pride, these kits embody the spirit and ambition of **Leyton Orient**.
+Crafted with precision and pride, our stunning new kit for the 2026/27 campaign embodies the spirit and ambition of **Leyton Orient**. We can't wait to see the lads don this new armour as they battle for Premier League glory!
 
-Prepare to be captivated by the full collection:
+Prepare to be captivated by the full collection.
 
 ![Kit Preview](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/Kit2627-preview.png)
 
@@ -60,9 +80,13 @@ Guardians of the net, prepare for battle in our formidable new goalkeeper kit! T
 
 ![Goalie Kit](https://www.github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/goalie2627-promo.png)
 
-## Conclusion
-An exciting new season lies ahead, full of challenges and opportunities, and we're more ready than ever to make our mark! The pre-season has been nothing short of spectacular, culminating in a dominant display to lift the pre-season cup. This early silverware is a clear indicator of our intent and the incredible progress we've made as a squad.
+## What's next?
+An exciting new season lies ahead, full of challenges and opportunities, and we're more ready than ever to make our mark! 
 
-We're buzzing with confidence, and the camaraderie within the team is at an all-time high. Every player, every member of the coaching staff, and every single one of you, **O's** faithful, shares the same ambition: to storm the Championship and secure that coveted automatic promotion spot. The dream is alive, and we're determined to make it a reality!
+The pre-season has been nothing short of spectacular, culminating in a dominant display to lift the pre-season cup. This early silverware is a clear indicator of our intent and the incredible progress we've made as a squad.
 
 ![Pre-season Cup Winners](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH10NewSeason/CH10-2.png)
+
+Smart business in the summer transfer window will be critical for success in the new season. Significant squad strengthening is essential if we're to truly charge for Premier League glory.
+
+At the same time, many clubs are already eyeing our top-performing players, and depending on who gets poached, we'll need to find suitable replacements.
