@@ -38,14 +38,14 @@ The improvement aren't just about numbers; they about our players maturing, gell
 The end of an era: our stalwart defender, *Omar Beckles*, has retired from professional football.
 
 <details>
-  <summary>About *Omar Beckles* <sup>click to expand</sup></summary>
+  <summary>About Omar Beckles <sup>click to expand</sup></summary>
 
-*Omar Beckles* is an English-born professional footballer of Grenadian descent. He played as a defender for **Leyton Orient** in EFL League One at the time of Inzaghi's appointment. Born on 25 October 1991 in Leytonstone, London, *Beckles* enjoyed a diverse club career spanning Spain, non-league English football, and the English Football League. He was the veteran in the club and a leader in the dressing room.
+  *Omar Beckles* is an English-born professional footballer of Grenadian descent. He played as a defender for **Leyton Orient** in EFL League One at the time of Inzaghi's appointment. Born on 25 October 1991 in Leytonstone, London, *Beckles* enjoyed a diverse club career spanning Spain, non-league English football, and the English Football League. He was the veteran in the club and a leader in the dressing room.
 
-Throughout his time with **the O's** in this save, *Beckles* has been a solid rotation option at the back. Despite his overall rating seeing a natural decline over the past two seasons, his presence remained commanding, consistently winning crucial headers and providing invaluable leadership to our defence.
+  Throughout his time with **the O's** in this save, *Beckles* has been a solid rotation option at the back. Despite his overall rating seeing a natural decline over the past two seasons, his presence remained commanding, consistently winning crucial headers and providing invaluable leadership to our defence.
 </details>
 
-On the other hand, *Dele Alli* has passed his prime despite all the attention he's received and can no longer improve. 
+On the other hand, *Dele Alli* has unfortunately passed his prime despite all the attention he's received and can no longer improve. 
 
 Our focus with him will now shift to maintaining his current level. *Dele* also sadly missed out on the 2026 FIFA World Cup, a tournament set to take place from June 11 to July 19, 2026, jointly hosted by 16 cities across three North American countries.
 
