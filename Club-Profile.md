@@ -97,9 +97,8 @@ Inside forward          Shadow Striker          Inside forward
 | *Will Lankshear*         | 20  | ST  |           | England              | 64  | £2,800,000   | £22,000 |                                 |
 
 ## Top Transfers
-
-<div align="center">
-  <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH07S2Summer/202508-Transfer_Ins.png" width="400"> <img src="https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH07S2Summer/202508-Transfer_Outs.png" width="400"></div>
+As of Chapter 11
+![Top Transfers](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH11S3Summer/TransferRecordS3.png)
 
 ## Performance
 
