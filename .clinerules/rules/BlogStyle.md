@@ -1,9 +1,4 @@
 ---
-description: 
-globs: *.md
-alwaysApply: false
----
----
 description: Guides the generation of blog content to ensure a consistent tone and style, including image attachment and collapsible section guidelines.
 globs: **/*.md
 alwaysApply: false
@@ -11,7 +6,7 @@ alwaysApply: false
 
 # Blog Post Style Guide
 
-## Lanugage
+## Language
 *   Write in British English.
 
 ## Tone
@@ -36,7 +31,7 @@ alwaysApply: false
 *   **Body:** Develop the main topic with supporting details, examples, and analysis.
 *   **Conclusion:** Summarize the main points and provide a call to action or concluding thought.
 *   **Image Attachments:**
-    *   Use the following format for image attachments: `https://github.com/alfred1137/LOFC-CM-202503/Wiki/Resources/SAMPLE1.png` and not the relative path of the image within the code base, i.e. `Resources\SAMPLE1.png`. E.g. `[!Form as of 13 Oct 2024](https:/github.com/alfred1137/LOFC-CM-202503/Wiki/Resources/Leyton_Orient_CM-20241013_1.png)` and not `Resources\Leyton_Orient_CM-20241013_1.png`
+    *   Use the following format for image attachments: `https://github.com/alfred1137/LOFC-CM-202503/Wiki/Resources/SAMPLE1.png` and not the relative path of the image within the code base, i.e. `Resources\SAMPLE1.png`. E.g. `[!Form as of 13 Oct 2024](https://github.com/alfred1137/LOFC-CM-202503/Wiki/Resources/Leyton_Orient_CM-20241013_1.png)` and not `Resources\Leyton_Orient_CM-20241013_1.png`
 *   **Collapsible Sections:**
     *   Use collapsible sections (details/summary) to hide less critical or lengthy information, improving readability.
     *   Example:
@@ -59,7 +54,7 @@ alwaysApply: false
 * Allowed image arrangements
     * Type 1: signle large image, e.g.
     ```
-    ![Squad Overview](mdc:https:/github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH08/squad-20251102.png)
+    ![Squad Overview](mdc:https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH08/squad-20251102.png)
     ```
     * Type 2: 2 small ones side by side, e.g.
     ```
@@ -95,4 +90,3 @@ Here's an example of a well-structured blog post:
 ## Conclusion
 
 [Write a concluding paragraph here.]
-```

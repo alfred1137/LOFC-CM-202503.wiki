@@ -1,9 +1,4 @@
 ---
-description: 
-globs: *.md
-alwaysApply: false
----
----
 description: Guidance on formatting names in blog articles
 globs: **/*.md
 alwaysApply: false
@@ -20,9 +15,8 @@ This guide provides instructions on how to format names consistently in blog art
 
 ## Manager Names
 
--   Manager is *Filippo Inzaghi*.
--   I am playing as *Inzaghi*.
--   Write as `I/me/my` and as `*Inzaghi*` interchangeably.
+-   Refer to the manager as *Filippo Inzaghi* or *Inzaghi*.
+-   When referring to the AI's role as the manager, use `I/me/my` interchangeably with `*Inzaghi*`.
 
 ## Individual Names
 
