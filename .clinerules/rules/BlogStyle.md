@@ -15,7 +15,7 @@ alwaysApply: false
     *   Example: "The journey is just beginning! The focus now is on maintaining our momentum, developing our young talent, and continuing to strengthen the squad in the January transfer window. The dream is promotion, and we're determined to make it a reality."
 *   **Informative and Insightful:** Provide valuable information and insightful analysis.
     *   Example: "You'll notice that I extensively exploited the free transfer market to strengthen the squad. Many of these free agents are national team players who previously played in leagues not currently represented in the game. However, this approach comes with two significant downsides."
-*   **Personal and Approachable:** Use a personal and approachable voice to connect with the audience.
+*   **Personal and Approachable:** Use a personal and approachable voice to connect with the audience, explicitly using first-person pronouns (I/me/my) when narrating the manager's actions, decisions, and reflections.
     *   Example: "Arriving in June 2024, I knew immediate action was needed. The squad required a significant overhaul to implement my tactical vision – a dynamic, attacking style built on a solid defensive foundation."
 
 ## Style
