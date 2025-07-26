@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The journey of **Leyton Orient** in Season 3 of the EFL Championship has been nothing short of exhilarating. As *Inzaghi*, I've witnessed our relentless pursuit of promotion, navigating the demanding schedule and the fierce competition of the league. This chapter reviews my progress in the first half of the season, highlighting key performances, my tactical insights, and the crucial movements I made in the January transfer window that have shaped our path forward. The dream of reaching the Premier League is palpable, and every decision I've made is geared towards making that a reality.
+The journey of **Leyton Orient** in Season 3 of the EFL Championship has been nothing short of exhilarating. *Inzaghi* led the relentless pursuit of promotion, navigating the demanding schedule and the fierce competition of the league. This chapter reviews my progress in the first half of the season, highlighting key performances, my tactical insights, and the crucial movements I made in the January transfer window that have shaped our path forward. The dream of reaching the Premier League is palpable, and every decision I've made is geared towards making that a reality.
 
 ## Season 3: First Half Performance – A Promotion Push
 
@@ -10,15 +10,16 @@ The first half of Season 3 saw us, **Leyton Orient**, establish ourselves as ser
 
 ### Cup Competitions
 
-My cup campaigns provided mixed fortunes but valuable experience:
+The cup campaigns provided mixed fortunes but valuable experience:
 
 *   **Carabao Cup:** I was pleased with our strong form, as we progressed through multiple rounds.
-    *   Round 1: A convincing 2-0 victory against *Oxford Utd* in August 2026.
+    *   Round 1: A convincing 2-0 victory against *Oxford United* in August 2026.
     *   Round 2: A dominant 3-0 win over *Blackburn* in late August 2026.
-    *   Round 3: Our journey concluded in a narrow 2-1 defeat to Premier League giants **Manchester City** in late September 2026. This was a commendable run against top-tier opposition, demonstrating our growing capabilities.
+    *   Round 3: Our journey concluded in a narrow 2-1 defeat to Premier League giants **Manchester City** in late September 2026. This was a commendable run against top-tier opposition, demonstrating our growing capabilities. Our only goal scored was a wonder freekick from distant by *Will Lankshear*.    
     ![Carabao Cup Round 3](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH12S3Winter/Carabao%20Cup%20Round%203.png)
+    ![Lankshear's wonder freekick](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH12S3Winter/Carabao%20Cup%20Round%203-1.mp4)
 
-*   **FA Cup:** My FA Cup campaign was short-lived, with an early exit.
+*   **FA Cup:** Our FA Cup campaign was short-lived, with an early exit.
     *   Round 4: A 1-0 loss to *Wrexham* in late January 2027.
     ![FA Cup Round 4](https://github.com/alfred1137/LOFC-CM-202503/wiki/Resources/CH12S3Winter/FA%20Cup%20Round%204.png)
 
@@ -27,10 +28,10 @@ My cup campaigns provided mixed fortunes but valuable experience:
 The league campaign was filled with highs and a few challenging moments for me:
 
 *   **Wins:**
-    *   Significant cup wins against *Oxford Utd* (2-0, Carabao R1) and *Blackburn* (3-0, Carabao R2) showcased our ability to perform on the knockout stage.
+    *   Significant cup wins against *Oxford United* (2-0, Carabao R1) and *Blackburn* (3-0, Carabao R2) showcased our ability to perform on the knockout stage.
     *   A commanding 4-0 home win against *Watford* in September 2026.
     *   A crucial 3-1 away win against *Cardiff* in November 2026.
-    *   A dominant 5-0 home win against *Oxford UTD* in the league in late January 2027, demonstrating strong attacking prowess.
+    *   A dominant 5-0 home win against *Oxford United* in the league in late January 2027, demonstrating strong attacking prowess.
 
 *   **Losses:**
     *   The narrow 2-1 Carabao Cup defeat to **Manchester City** in September 2026 stands out as a tough but respectable exit.
@@ -39,7 +40,7 @@ The league campaign was filled with highs and a few challenging moments for me:
     *   The FA Cup Fourth Round loss to *Wrexham* (1-0) in late January 2027.
 
 *   **Draws:**
-    *   Several draws, including 1-1 against *Oxford Utd* (August), 2-2 against *Reading* (August), 1-1 against *Hull* (October), and 1-1 against *Middlesbrough* (January), pointed to our tenacity but also highlighted missed opportunities to convert draws into wins.
+    *   Several draws, including 1-1 against *Oxford United* (August), 2-2 against *Reading* (August), 1-1 against *Hull* (October), and 1-1 against *Middlesbrough* (January), pointed to our tenacity but also highlighted missed opportunities to convert draws into wins.
 
 ### Tactical Successes and Challenges
 
